@@ -1,34 +1,37 @@
 # Working TROJAN Configurations (URL Format)
-# Generated at: 2026-11-30 07:36:33
+# Generated at: 2026-11-30 21:06:06
 # Format: Each line contains one working configuration as URL
 
-# Tested at: 2026-11-30 09:03:28 | Response: 0.230s | IP: 2a09:bac5:cb21:3228::4ff:63 | Country: 🇺🇸 United States - US
-trojan://123456@104.17.234.157:2096?host=321dfbc6.uir-9i6.pages.dev&path=%2F&security=tls&sni=321dfbc6.uir-9i6.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8US-8f2f4a1d98fd208a2faef949793eeebf
+# Tested at: 2026-11-30 22:33:52 | Response: 0.771s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
+trojan://y7crJUuoHQHxwuAbhPwAEcM8J_A4VG0s@151.115.101.137:443?security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
 
-# Tested at: 2026-11-30 09:03:29 | Response: 0.438s | IP: 104.28.167.115 | Country: 🇺🇸 United States - US
-trojan://123456@104.18.35.86:2096?host=321dfbc6.uir-9i6.pages.dev&path=%2F&security=tls&sni=321dfbc6.uir-9i6.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8US-04d163b8e98e6c34d524328c99926ac9
+# Tested at: 2026-11-30 22:33:52 | Response: 0.826s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
+trojan://M9fuA8KNPVmS4T0WS9Uz8AryZw-DnmZ6@151.115.101.137:443?security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
 
-# Tested at: 2026-11-30 09:05:48 | Response: 0.742s | IP: 152.175.1.172 | Country: 🇭🇰 Hong Kong - HK
-trojan://5ffd7be6-8adf-3797-adaa-a57decd8d05c@152.175.1.172:16918?security=tls&sni=cloudsync-prod.s3.amazonaws.com#%F0%9F%87%AD%F0%9F%87%B0HK-afa0c2ea71970ef40434f0d2f6a49fec
+# Tested at: 2026-11-30 22:33:52 | Response: 0.708s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
+trojan://YbAD6RRK6nJUJt0nZ242g2VPynWHu0pj@151.115.101.137:443?security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
 
-# Tested at: 2026-11-30 09:05:48 | Response: 1.099s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@151.115.101.137:443?alpn=h2%2Chttp%2F1.1&fp=firefox&security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
+# Tested at: 2026-11-30 22:35:50 | Response: 0.928s | IP: 46.183.218.249 | Country: 🇱🇻 Latvia - LV
+trojan://tKWYgKbf02jpeWghapEWeJyaCSG0CeNN@185.134.201.231:2226?alpn=http%2F1.1&fp=edge&security=tls&sni=vkc9.secured-by-tenzo.sbs#%F0%9F%87%B1%F0%9F%87%BBLV-702168e7bcd57e295c2ca87b1b4a6500
 
-# Tested at: 2026-11-30 09:06:52 | Response: 1.257s | IP: 85.192.48.118 | Country: 🇫🇮 Finland - FI
-trojan://5VuLBwLyypLp732j0PvFEJSF7qEf-Tfw@171.22.74.159:56443?fp=firefox&path=%2Ftrojan&security=tls&sni=chemws.cryposikel.ru&type=ws#%F0%9F%87%AB%F0%9F%87%AEFI-9ad20a1fbb96b7c99bdddc5e504e0f2c
+# Tested at: 2026-11-30 22:36:23 | Response: 0.652s | IP: 193.123.160.109 | Country: 🇯🇵 Japan - JP
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?fp=chrome&security=tls&sni=193.123.160.109#%F0%9F%87%AF%F0%9F%87%B5JP-375ea36bf07969acf9d3f22012a62c64
 
-# Tested at: 2026-11-30 09:07:20 | Response: 1.373s | IP: 146.70.192.202 | Country: 🇸🇬 Singapore - SG
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@172.67.199.12:443?alpn=http%2F1.1&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&path=%2F&security=tls&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&type=ws#%F0%9F%87%B8%F0%9F%87%ACSG-19fceab2e9ab1622e5209679e1248aaa
+# Tested at: 2026-11-30 22:40:42 | Response: 2.429s | IP: 82.152.141.87 | Country: 🇳🇱 The Netherlands - NL
+trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?alpn=http%2F1.1&fp=firefox&host=gtavi.xelviro.ir&path=%2Fwss&security=tls&sni=gtavi.xelviro.ir&type=ws#%F0%9F%87%B3%F0%9F%87%B1NL-45a8b5f9b55184facc57a7dab9f4eb57
 
-# Tested at: 2026-11-30 09:08:38 | Response: 1.849s | IP: 192.3.30.139 | Country: 🇺🇸 United States - US
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?fp=chrome&host=parsa-panel-u48we.wotic15356.workers.dev&path=%2Fpulse&security=tls&sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8US-c35eb52685bb690c9e49b2e6bd10f855
+# Tested at: 2026-11-30 22:41:17 | Response: 1.353s | IP: 146.70.192.202 | Country: 🇸🇬 Singapore - SG
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?alpn=http%2F1.1&fp=chrome&path=%2F&security=tls&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&type=ws#%F0%9F%87%B8%F0%9F%87%ACSG-e660644e7f209cb2c79110cc07bfef6e
 
-# Tested at: 2026-11-30 09:11:27 | Response: 0.937s | IP: 86.38.247.109 | Country: 🇸🇬 Singapore - SG
-trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&host=%3Ftelegram---planb_net---planb_net---planb_net---planb_net&security=tls&sni=ul-singapore1.09vpn.com#%F0%9F%87%B8%F0%9F%87%ACSG-dc18f4a9749e8a0664beaff6d45b07e7
+# Tested at: 2026-11-30 22:41:42 | Response: 1.034s | IP: 217.217.222.227 | Country: 🇩🇪 Germany - DE
+trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-c2.catcat321.com:20022?security=tls&sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AADE-b775bff0d4454ef5210a4ab001671df6
 
-# Tested at: 2026-11-30 09:14:01 | Response: 1.008s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-5bfa0fa7229db8a049cc19a29de7406e
+# Tested at: 2026-11-30 22:41:42 | Response: 1.175s | IP: 188.132.176.179 | Country: 🇹🇷 Türkiye - TR
+trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-01.catcat321.com:20018?security=tls#%F0%9F%87%B9%F0%9F%87%B7TR-add1527b2c5ce9ddfe55cf26fecdb3af
 
-# Tested at: 2026-11-30 09:14:42 | Response: 0.677s | IP: 47.245.38.62 | Country: 🇯🇵 Japan - JP
-trojan://+vuY9gGdZ/h7Yk4Q@xinbulongdong.com:443?security=tls&sni=xinbulongdong.com#%F0%9F%87%AF%F0%9F%87%B5JP-55a3253ff6e44af0df5345fd78e18030
+# Tested at: 2026-11-30 22:41:42 | Response: 1.043s | IP: 188.132.176.179 | Country: 🇹🇷 Türkiye - TR
+trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-01.catcat321.com:20018?security=tls&sni=hk.catxstar.com#%F0%9F%87%B9%F0%9F%87%B7TR-add1527b2c5ce9ddfe55cf26fecdb3af
+
+# Tested at: 2026-11-30 22:41:43 | Response: 1.603s | IP: 89.36.162.42 | Country: 🇦🇪 United Arab Emirates - AE
+trojan://7ad79fc1-d708-45cb-8bfc-a3cbe1400957@sclass-01.catcat321.com:20123?security=tls&sni=hk.catxstar.com#%F0%9F%87%A6%F0%9F%87%AAAE-6cdc60ed6ce32ba39f3dc4ebec5e523d
 
