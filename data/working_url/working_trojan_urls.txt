@@ -1,109 +1,79 @@
 # Working TROJAN Configurations (URL Format)
-# Generated at: 2026-12-03 18:00:45
+# Generated at: 2026-12-04 10:12:21
 # Format: Each line contains one working configuration as URL
 
-# Tested at: 2026-12-03 19:28:03 | Response: 1.052s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://Ue83bJYxUdBbpcm5wt7R32HR3HaCTWzx@151.115.101.137:443?security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
+# Tested at: 2026-12-04 11:37:24 | Response: 0.240s | IP: 12.217.32.106 | Country: 🇺🇸 United States - US
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?alpn=h2&security=tls&sni=a7x2a06a22.boredgamings.xyz#%F0%9F%87%BA%F0%9F%87%B8US-5c9f4f4498b89db08f9e25b3f2fcf27e
 
-# Tested at: 2026-12-03 19:28:23 | Response: 0.931s | IP: 2400:c620:26:2::a | Country: 🇭🇰 Hong Kong - HK
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@154.212.135.229:48684?security=tls&sni=hk03.jiasu.one#%F0%9F%87%AD%F0%9F%87%B0HK-72332147b4a66dc7a83dd992fd15acc4
+# Tested at: 2026-12-04 11:40:06 | Response: 0.813s | IP: 2402:a7c0:3003:104:1c00:30ff:fe00:12b | Country: 🇸🇬 Singapore - SG
+trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&sni=m.microsoft.com#%F0%9F%87%B8%F0%9F%87%ACSG-7a9e196693c55c96cf729543590f1ed2
 
-# Tested at: 2026-12-03 19:28:24 | Response: 1.144s | IP: 2001:df1:7880:7::99 | Country: 🇭🇰 Hong Kong - HK
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@154.212.135.229:16985?security=tls&sni=hk01.jiasu.one#%F0%9F%87%AD%F0%9F%87%B0HK-62534609f72ecd615a754503a0df7503
-
-# Tested at: 2026-12-03 19:28:24 | Response: 1.146s | IP: 162.141.136.159 | Country: 🇭🇰 Hong Kong - HK
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@154.212.135.229:32770?security=tls&sni=hkhy.jiasu.one#%F0%9F%87%AD%F0%9F%87%B0HK-2b4ad6c3c816e3dc7d0666add4bfba9b
-
-# Tested at: 2026-12-03 19:28:24 | Response: 1.874s | IP: 2a12:bec0:68f:799:: | Country: 🇺🇸 United States - US
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@154.212.135.229:16978?security=tls&sni=us06.200913.xyz#%F0%9F%87%BA%F0%9F%87%B8US-316c35b4afeeb10f8a52a71c6c3e2543
-
-# Tested at: 2026-12-03 19:28:25 | Response: 1.517s | IP: 5.9.39.144 | Country: 🇩🇪 Germany - DE
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@154.212.135.229:51479?security=tls&sni=de01.200913.xyz#%F0%9F%87%A9%F0%9F%87%AADE-e2d5914b422b626c1cbf1fe5a71b03c5
-
-# Tested at: 2026-12-03 19:28:26 | Response: 1.700s | IP: 154.53.164.100 | Country: 🇹🇷 Türkiye - TR
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@154.212.135.229:20305?security=tls&sni=tr02.jiasu.one#%F0%9F%87%B9%F0%9F%87%B7TR-1083d5090d4bd0f2e67d3b0e898cae74
-
-# Tested at: 2026-12-03 19:29:45 | Response: 1.040s | IP: 173.234.15.84 | Country: 🇸🇬 Singapore - SG
-trojan://Z5lvhmLqSc@173.234.15.84:48994?fp=chrome&security=tls&sni=m.microsoft.com#%F0%9F%87%B8%F0%9F%87%ACSG-7a9e196693c55c96cf729543590f1ed2
-
-# Tested at: 2026-12-03 19:31:16 | Response: 0.770s | IP: 154.40.60.56 | Country: 🇹🇼 Taiwan - TW
+# Tested at: 2026-12-04 11:41:44 | Response: 0.711s | IP: 2400:70e0:b000:0:9828:fbff:fe32:a1fe | Country: 🇹🇼 Taiwan - TW
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@218.33.111.31:28478?security=tls&sni=r.tw2.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-276b90bec262c2127ccbe07ae53b90a2
 
-# Tested at: 2026-12-03 19:31:16 | Response: 0.972s | IP: 154.40.60.133 | Country: 🇹🇼 Taiwan - TW
+# Tested at: 2026-12-04 11:41:44 | Response: 0.743s | IP: 154.40.60.133 | Country: 🇹🇼 Taiwan - TW
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@218.33.111.31:59188?security=tls&sni=r.tw3.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-c5e1f9c22f2419da1a29cd0672dbf22e
 
-# Tested at: 2026-12-03 19:31:56 | Response: 0.844s | IP: 89.167.172.5 | Country: 🇸🇬 Singapore - SG
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@36d.catcat321.com:44114?security=tls&sni=d.sgj2.cat.bilibili.com#%F0%9F%87%B8%F0%9F%87%ACSG-d51d3a5237614862ee9bd4f4180980e0
+# Tested at: 2026-12-04 11:41:48 | Response: 1.256s | IP: 103.97.91.123 | Country: 🇳🇬 Nigeria - NG
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@217.217.222.230:20051?security=tls&sni=hk.catxstar.com#%F0%9F%87%B3%F0%9F%87%ACNG-dc221437da062de73ff32243fa00431a
 
-# Tested at: 2026-12-03 19:34:00 | Response: 1.579s | IP: 107.172.79.9 | Country: 🇺🇸 United States - US
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@a-cm.jiasu.one:49939?security=tls&sni=us05.200913.xyz#%F0%9F%87%BA%F0%9F%87%B8US-9ec507d6b2bc21b13bdf63eaab9364a5
-
-# Tested at: 2026-12-03 19:34:01 | Response: 1.840s | IP: 79.99.78.99 | Country: 🇺🇸 United States - US
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@a-cm.jiasu.one:16978?security=tls&sni=us06.200913.xyz#%F0%9F%87%BA%F0%9F%87%B8US-93985d34938c47d69affaf6ab0a73bd1
-
-# Tested at: 2026-12-03 19:34:23 | Response: 0.602s | IP: 107.148.98.132 | Country: 🇯🇵 Japan - JP
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:15238?security=tls&sni=r.jp7.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-8cca26c589f2e104a59ebc1382aea944
-
-# Tested at: 2026-12-03 19:34:23 | Response: 0.658s | IP: 2401:ce20:6::13 | Country: 🇯🇵 Japan - JP
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:31771?security=tls&sni=r.jp12.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-d7555f828ea5cbe515eead8e8fe9083f
-
-# Tested at: 2026-12-03 19:34:23 | Response: 0.746s | IP: 154.40.60.56 | Country: 🇹🇼 Taiwan - TW
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:27353?security=tls&sni=r.tw2.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-7b16de4428273b7b8017579f916bfcbe
-
-# Tested at: 2026-12-03 19:34:23 | Response: 0.794s | IP: 103.76.86.98 | Country: 🇯🇵 Japan - JP
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:32581?security=tls&sni=r.jp2.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-7e9e9ea8581f36d4afa9592c42f02391
-
-# Tested at: 2026-12-03 19:34:23 | Response: 0.820s | IP: 2400:70e0:b000:0:be24:11ff:fe99:d8e8 | Country: 🇹🇼 Taiwan - TW
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:59188?security=tls&sni=r.tw3.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-5e910048658fe29d764002ed6c43f96b
-
-# Tested at: 2026-12-03 19:34:23 | Response: 0.921s | IP: 119.237.242.91 | Country: 🇭🇰 Hong Kong - HK
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:30492?security=tls&sni=r.hk9.cat.bilibili.com#%F0%9F%87%AD%F0%9F%87%B0HK-594bb46e554b1d4a127c58aad922914f
-
-# Tested at: 2026-12-03 19:34:23 | Response: 1.135s | IP: 23.172.200.86 | Country: 🇺🇸 United States - US
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:42969?security=tls&sni=r.us4.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-a42e700b763653014e66c3c35c997d62
-
-# Tested at: 2026-12-03 19:34:23 | Response: 1.164s | IP: 221.155.165.12 | Country: 🇰🇷 South Korea - KR
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:24977?security=tls&sni=r.kr2.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-9313272dfd9c6046acd4ffa3055ac7b0
-
-# Tested at: 2026-12-03 19:34:23 | Response: 1.227s | IP: 204.12.195.12 | Country: 🇺🇸 United States - US
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:27074?security=tls&sni=r.us6.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-ffe18b62921823cdd69976739ba9c397
-
-# Tested at: 2026-12-03 19:34:24 | Response: 0.964s | IP: 154.40.60.56 | Country: 🇹🇼 Taiwan - TW
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:28478?security=tls&sni=r.tw2.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-0e22d2ddda2c0ef0e42432fba86d6e28
-
-# Tested at: 2026-12-03 19:34:24 | Response: 1.577s | IP: 183.97.197.1 | Country: 🇰🇷 South Korea - KR
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:32896?security=tls&sni=r.kr2.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-e4263ad899edf930c70960ccb3755203
-
-# Tested at: 2026-12-03 19:34:24 | Response: 1.754s | IP: 183.97.197.1 | Country: 🇰🇷 South Korea - KR
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:48425?security=tls&sni=r.kr2.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-62a8e083712b9909dccaab0b3b6493b8
-
-# Tested at: 2026-12-03 19:34:24 | Response: 1.089s | IP: 23.172.200.87 | Country: 🇺🇸 United States - US
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:31468?security=tls&sni=r.us10.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-6950c2f993141567b99e447980f6b1f5
-
-# Tested at: 2026-12-03 19:34:25 | Response: 2.606s | IP: 23.172.200.86 | Country: 🇺🇸 United States - US
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:12928?security=tls&sni=r.us4.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-585f1d0cf5b13b9a53defacea20314ae
-
-# Tested at: 2026-12-03 19:34:25 | Response: 2.523s | IP: 61.239.238.134 | Country: 🇭🇰 Hong Kong - HK
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:31730?security=tls&sni=r.hk13.cat.bilibili.com#%F0%9F%87%AD%F0%9F%87%B0HK-87e56f04cf5a04eb85f287ed9b011384
-
-# Tested at: 2026-12-03 19:34:26 | Response: 0.817s | IP: 218.33.111.2 | Country: 🇯🇵 Japan - JP
+# Tested at: 2026-12-04 11:44:51 | Response: 0.615s | IP: 2401:ce20:6::3 | Country: 🇯🇵 Japan - JP
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:40465?security=tls&sni=r.jp13.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-6a5bbc6d9052eab8b573814864c9b169
 
-# Tested at: 2026-12-03 19:35:09 | Response: 0.608s | IP: 156.246.93.237 | Country: 🇯🇵 Japan - JP
+# Tested at: 2026-12-04 11:44:52 | Response: 0.807s | IP: 119.237.242.91 | Country: 🇭🇰 Hong Kong - HK
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:30492?security=tls&sni=r.hk9.cat.bilibili.com#%F0%9F%87%AD%F0%9F%87%B0HK-594bb46e554b1d4a127c58aad922914f
+
+# Tested at: 2026-12-04 11:44:52 | Response: 0.900s | IP: 2400:70e0:b000:0:9828:fbff:fe32:a1fe | Country: 🇹🇼 Taiwan - TW
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:27353?security=tls&sni=r.tw2.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-7b16de4428273b7b8017579f916bfcbe
+
+# Tested at: 2026-12-04 11:44:52 | Response: 0.949s | IP: 154.40.60.56 | Country: 🇹🇼 Taiwan - TW
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:28478?security=tls&sni=r.tw2.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-0e22d2ddda2c0ef0e42432fba86d6e28
+
+# Tested at: 2026-12-04 11:44:52 | Response: 0.969s | IP: 154.40.60.233 | Country: 🇹🇼 Taiwan - TW
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:59188?security=tls&sni=r.tw3.cat.bilibili.com#%F0%9F%87%B9%F0%9F%87%BCTW-5e910048658fe29d764002ed6c43f96b
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.030s | IP: 23.172.200.86 | Country: 🇺🇸 United States - US
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:42969?security=tls&sni=r.us4.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-a42e700b763653014e66c3c35c997d62
+
+# Tested at: 2026-12-04 11:44:52 | Response: 0.587s | IP: 107.148.98.132 | Country: 🇯🇵 Japan - JP
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:15238?security=tls&sni=r.jp7.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-8cca26c589f2e104a59ebc1382aea944
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.134s | IP: 23.172.200.87 | Country: 🇺🇸 United States - US
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:31468?security=tls&sni=r.us10.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-6950c2f993141567b99e447980f6b1f5
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.247s | IP: 23.172.200.86 | Country: 🇺🇸 United States - US
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:12928?security=tls&sni=r.us4.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-585f1d0cf5b13b9a53defacea20314ae
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.251s | IP: 183.97.197.1 | Country: 🇰🇷 South Korea - KR
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:24977?fp=chrome&security=tls&sni=r.kr2.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-9313272dfd9c6046acd4ffa3055ac7b0
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.276s | IP: 204.12.195.12 | Country: 🇺🇸 United States - US
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:27074?security=tls&sni=r.us6.cat.bilibili.com#%F0%9F%87%BA%F0%9F%87%B8US-ffe18b62921823cdd69976739ba9c397
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.426s | IP: 183.97.197.1 | Country: 🇰🇷 South Korea - KR
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:48425?fp=chrome&security=tls&sni=r.kr2.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-62a8e083712b9909dccaab0b3b6493b8
+
+# Tested at: 2026-12-04 11:44:52 | Response: 1.455s | IP: 221.155.165.12 | Country: 🇰🇷 South Korea - KR
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:32896?fp=chrome&security=tls&sni=r.kr2.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-e4263ad899edf930c70960ccb3755203
+
+# Tested at: 2026-12-04 11:44:53 | Response: 2.241s | IP: 2401:ce20:6::13 | Country: 🇯🇵 Japan - JP
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:31771?security=tls&sni=r.jp12.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-d7555f828ea5cbe515eead8e8fe9083f
+
+# Tested at: 2026-12-04 11:44:54 | Response: 2.759s | IP: 103.76.86.98 | Country: 🇯🇵 Japan - JP
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:32581?security=tls&sni=r.jp2.cat.bilibili.com#%F0%9F%87%AF%F0%9F%87%B5JP-7e9e9ea8581f36d4afa9592c42f02391
+
+# Tested at: 2026-12-04 11:45:41 | Response: 0.587s | IP: 156.246.93.237 | Country: 🇯🇵 Japan - JP
 trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?security=tls&sni=jpk.wentibuxiaobuda.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-46039ff02cf11d3b3d80fc8b988051a2
 
-# Tested at: 2026-12-03 19:35:09 | Response: 0.889s | IP: 52.193.232.206 | Country: 🇯🇵 Japan - JP
-trojan://0400697c-b581-4575-9d2f-0bbd4659312d@jp005.421421.xyz:20230?security=tls&sni=www.alibaba.com&type=ws#%F0%9F%87%AF%F0%9F%87%B5JP-78b4cc314afeb2c3cc77ab2882c60ab0
+# Tested at: 2026-12-04 11:46:19 | Response: 0.666s | IP: 154.64.226.150 | Country: 🇯🇵 Japan - JP
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20080?security=tls&sni=hk.catxstar.com#%F0%9F%87%AF%F0%9F%87%B5JP-c0d9404c3cf734c04ec8b71ed5e948a6
 
-# Tested at: 2026-12-03 19:35:38 | Response: 1.162s | IP: 188.132.176.179 | Country: 🇹🇷 Türkiye - TR
-trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-01.catcat321.com:20018?security=tls&sni=sclass-01.catcat321.com#%F0%9F%87%B9%F0%9F%87%B7TR-add1527b2c5ce9ddfe55cf26fecdb3af
+# Tested at: 2026-12-04 11:46:19 | Response: 1.040s | IP: 157.85.101.135 | Country: 🇹🇭 Thailand - TH
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-01.catcat321.com:20169?security=tls&sni=hk.catxstar.com#%F0%9F%87%B9%F0%9F%87%ADTH-7bd00625cfeae1be65d8ad15d3e606b2
 
-# Tested at: 2026-12-03 19:35:47 | Response: 1.352s | IP: 186.158.183.9 | Country: 🇦🇷 Argentina - AR
-trojan://b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9@sclass-a1.catcat321.com:20119?security=tls&sni=hk.catxstar.com#%F0%9F%87%A6%F0%9F%87%B7AR-0049db6806af4dd0afb9e18bf79fa5e3
+# Tested at: 2026-12-04 11:46:20 | Response: 1.223s | IP: 2407:d840:50:3:fe3d:282a:9660:d449 | Country: 🇸🇬 Singapore - SG
+trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-00.catcat321.com:20060?security=tls&sni=sg.catxstar.com#%F0%9F%87%B8%F0%9F%87%ACSG-a1c69af6029d4d45a613d50bcf588721
 
-# Tested at: 2026-12-03 19:35:51 | Response: 1.379s | IP: 2a06:f901:4001:100::84ee:55e7 | Country: 🇳🇬 Nigeria - NG
-trojan://40a8a71b-91d3-4b63-9907-5e12ad2259c1@sclass-c2.catcat321.com:20051?security=tls&sni=hk.catxstar.com#%F0%9F%87%B3%F0%9F%87%ACNG-a99ba70670129e2e9d84cb2691cf066c
-
-# Tested at: 2026-12-03 19:36:39 | Response: 0.676s | IP: 47.245.38.62 | Country: 🇯🇵 Japan - JP
-trojan://+vuY9gGdZ/h7Yk4Q@xinbulongdong.com:443?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-55a3253ff6e44af0df5345fd78e18030
+# Tested at: 2026-12-04 11:47:23 | Response: 0.557s | IP: 47.245.38.62 | Country: 🇯🇵 Japan - JP
+trojan://+vuY9gGdZ/h7Yk4Q@xinbulongdong.com:443?security=tls&sni=xinbulongdong.com#%F0%9F%87%AF%F0%9F%87%B5JP-55a3253ff6e44af0df5345fd78e18030
 

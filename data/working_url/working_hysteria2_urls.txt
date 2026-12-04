@@ -1,790 +1,664 @@
 # Working HYSTERIA2 Configurations (URL Format)
-# Generated at: 2026-12-03 18:00:45
+# Generated at: 2026-12-04 10:12:21
 # Format: Each line contains one working configuration as URL
 
-# Tested at: 2026-12-03 19:36:53 | Response: 0.866s | IP: 2a03:6f00:a::2:c20b | Country: 🇷🇺 Russia - RU
-hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BARU-3e2a4cc49a05d92c3f10012c1935db2c
+# Tested at: 2026-12-04 11:47:39 | Response: 0.846s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@03e3b5df-tmkao0-u4zg37-1jcwu.sg7.hyhuawei.com:443?sni=03e3b5df-tmkao0-u4zg37-1jcwu.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-6e77735a26daa29a5a065d14d3cf9699
 
-# Tested at: 2026-12-03 19:36:53 | Response: 0.831s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@078d465f-tpneo0-tqdv24-19xg1.sg7.hyhuawei.com:443?insecure=1&sni=078d465f-tpneo0-tqdv24-19xg1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ab7e467ac841c7e180046af2458d73b4
+# Tested at: 2026-12-04 11:47:39 | Response: 0.871s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@0c8a39e2-tmkao0-tqsp0c-1imi4.sg7.hyhuawei.com:443?sni=0c8a39e2-tmkao0-tqsp0c-1imi4.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-bf461f4bef445d332c8e4d65f9a9a0aa
 
-# Tested at: 2026-12-03 19:36:53 | Response: 0.870s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@0dc18086-tpneo0-u7lsyt-1khwf.sg7.hyhuawei.com:443?sni=0dc18086-tpneo0-u7lsyt-1khwf.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-252c53937c88603a04d0c8de41e97112
+# Tested at: 2026-12-04 11:47:39 | Response: 0.843s | IP: 2a03:6f00:a::2:c20b | Country: 🇷🇺 Russia - RU
+hysteria2://41edb44c8e@103.88.243.142:11592?sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BARU-3e2a4cc49a05d92c3f10012c1935db2c
 
-# Tested at: 2026-12-03 19:36:53 | Response: 0.924s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com:443?sni=0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-1f79cb93ba9d6c84aa1b67783b5eb58b
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.874s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com:443?sni=10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-662983dd359eaaa57721d05e8d65dc50
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.962s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@0d309893-tpp9c0-tvvhcz-tl32.nw4.hyhuawei.com:443?sni=0d309893-tpp9c0-tvvhcz-tl32.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9d61037b6358a76d10e093d7ae42004e
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.961s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com:443?insecure=1&sni=07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-be49d5be5cef2054b777825b5693871c
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.964s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@0d6ed79d-tlsio0-u4ai7k-z7a1.nw4.hyhuawei.com:443?insecure=1&sni=0d6ed79d-tlsio0-u4ai7k-z7a1.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-c79a030341c42030a5697e68d3bee472
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.981s | IP: 103.115.108.50 | Country: 🇹🇼 Taiwan - TW
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BCTW-4fad6bd479e35364aa0a84c4a15b365d
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.999s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@0f9668d3-tpneo0-tqgoxo-mv7m.nw4.hyhuawei.com:443?sni=0f9668d3-tpneo0-tqgoxo-mv7m.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ae96c231f2e990cb65d5ebb89c168b68
-
-# Tested at: 2026-12-03 19:36:54 | Response: 1.189s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@02054244-tpsyo0-u1vxv2-v3c2.nw4.hyhuawei.com:443?insecure=1&sni=02054244-tpsyo0-u1vxv2-v3c2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-5ebea5cbb071539e088f81eb050db694
-
-# Tested at: 2026-12-03 19:36:54 | Response: 0.343s | IP: 31.76.104.200 | Country: 🇨🇭 Switzerland - CH
+# Tested at: 2026-12-04 11:47:39 | Response: 0.876s | IP: 31.76.104.200 | Country: 🇨🇭 Switzerland - CH
 hysteria2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#%F0%9F%87%A8%F0%9F%87%ADCH-b6e987721971125b95c696a9fd4908e9
 
-# Tested at: 2026-12-03 19:36:54 | Response: 0.797s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@0916dd08-tpneo0-trg4wh-z65w.sg7.hyhuawei.com:443?insecure=1&sni=0916dd08-tpneo0-trg4wh-z65w.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-9cd6f9fc14340846c6cdeff21bfdf34d
+# Tested at: 2026-12-04 11:47:39 | Response: 0.874s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@0dc18086-tpneo0-u7lsyt-1khwf.sg7.hyhuawei.com:443?insecure=1&sni=0dc18086-tpneo0-u7lsyt-1khwf.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-252c53937c88603a04d0c8de41e97112
 
-# Tested at: 2026-12-03 19:36:54 | Response: 1.652s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com:443?sni=00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-a6f0d2d5953485a42774d04e7abaec4b
-
-# Tested at: 2026-12-03 19:36:55 | Response: 2.177s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com:443?sni=03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-0145409d9f65e93c048538dc213c226c
-
-# Tested at: 2026-12-03 19:36:55 | Response: 0.408s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:47:39 | Response: 1.086s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
 hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@0259fa63-tmm5c0-tvb36r-1qwom.sg7.hyhuawei.com:443?insecure=1&sni=0259fa63-tmm5c0-tvb36r-1qwom.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-96dd1525bfa2c9a7f923d55e101d9330
 
-# Tested at: 2026-12-03 19:36:55 | Response: 2.940s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?sni=0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9ebbccbff41a495a9ec78a728d6027ef
+# Tested at: 2026-12-04 11:47:39 | Response: 1.278s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com:443?insecure=1&sni=07f4cef4-tpsyo0-tsvp7t-1kcpe.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-be49d5be5cef2054b777825b5693871c
 
-# Tested at: 2026-12-03 19:36:56 | Response: 0.646s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@02b717f0-tmm5c0-twj07b-fm2v.sg7.hyhuawei.com:443?insecure=1&sni=02b717f0-tmm5c0-twj07b-fm2v.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-1e25f7bcd34d6cc4964fac8d07063934
+# Tested at: 2026-12-04 11:47:39 | Response: 1.410s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@082874c3-tpsyo0-twjnjx-1q9g2.nw4.hyhuawei.com:443?insecure=1&sni=082874c3-tpsyo0-twjnjx-1q9g2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-35766117b375f7fae2f7ed6f0a65d971
 
-# Tested at: 2026-12-03 19:36:57 | Response: 1.170s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://d6e1207c-f41a-11ef-9495-f23c91cfbbc9@05a33aa3-tmm5c0-tzzpok-1sllg.hk3.hyhuawei.com:443?insecure=1&sni=05a33aa3-tmm5c0-tzzpok-1sllg.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-dcf7ca80e3051a1e3e5e58c78a35b386
+# Tested at: 2026-12-04 11:47:39 | Response: 1.024s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@078d465f-tpneo0-tqdv24-19xg1.sg7.hyhuawei.com:443?insecure=1&sni=078d465f-tpneo0-tqdv24-19xg1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ab7e467ac841c7e180046af2458d73b4
 
-# Tested at: 2026-12-03 19:36:57 | Response: 1.273s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://a18ef18e-293a-11ef-b76e-f23c91cfbbc9@09661312-tmm5c0-u1dafb-1ro8s.hk3.hyhuawei.com:443?sni=09661312-tmm5c0-u1dafb-1ro8s.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-f2c9cb5e62cd5322b281407c8d1fd859
+# Tested at: 2026-12-04 11:47:41 | Response: 0.527s | IP: 103.115.108.50 | Country: 🇹🇼 Taiwan - TW
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=https%25253a%25252f%25252ft.me%25252foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BCTW-4fad6bd479e35364aa0a84c4a15b365d
 
-# Tested at: 2026-12-03 19:36:57 | Response: 1.732s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@007618a8-tmm5c0-tvvhcz-tl32.hk3.hyhuawei.com:443?insecure=1&sni=007618a8-tmm5c0-tvvhcz-tl32.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-eed544125cae2ae7888c03fd341d0e9b
+# Tested at: 2026-12-04 11:47:41 | Response: 0.616s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@07ec5064-tpsyo0-ttyyk7-1h0r9.sg7.hyhuawei.com:443?insecure=1&sni=07ec5064-tpsyo0-ttyyk7-1h0r9.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-1443a8423274e9c9925555cb83856ee1
 
-# Tested at: 2026-12-03 19:36:59 | Response: 0.521s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-c61a8a1a40484d39413569f3e699f212
+# Tested at: 2026-12-04 11:47:42 | Response: 1.019s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@0509786d-tpsyo0-u10a65-1os43.nw4.hyhuawei.com:443?insecure=1&sni=0509786d-tpsyo0-u10a65-1os43.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-a1e42603dc9182ad20205f76d83950d4
 
-# Tested at: 2026-12-03 19:36:59 | Response: 0.552s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-79c4e157d316edf64918ba4695cd5252
+# Tested at: 2026-12-04 11:47:42 | Response: 1.295s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@0f9668d3-tpneo0-tqgoxo-mv7m.nw4.hyhuawei.com:443?sni=0f9668d3-tpneo0-tqgoxo-mv7m.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ae96c231f2e990cb65d5ebb89c168b68
 
-# Tested at: 2026-12-03 19:36:59 | Response: 0.593s | IP: 129.225.181.46 | Country: 🇯🇵 Japan - JP
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5JP-f2d1559883532aaaeaed2780b642f625
-
-# Tested at: 2026-12-03 19:36:59 | Response: 0.568s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-a8a69b8874ea477964c4b9e90b3e4d19
-
-# Tested at: 2026-12-03 19:36:59 | Response: 0.623s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-e4d95062074473afc2639a144a65628d
-
-# Tested at: 2026-12-03 19:36:59 | Response: 0.667s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.80:13337?sni=uk-tube-01.stre4m.net#%F0%9F%87%AC%F0%9F%87%A7GB-fb50654b1884e94d1917ad315fae6981
-
-# Tested at: 2026-12-03 19:36:59 | Response: 0.670s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=127.0.0.1#%F0%9F%87%AC%F0%9F%87%A7GB-99b463928762019cfc15921418934d4b
-
-# Tested at: 2026-12-03 19:36:59 | Response: 0.690s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-f6e4c4fe884386697a03bd1c92350d06
-
-# Tested at: 2026-12-03 19:37:00 | Response: 0.841s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@1187bdf2-tpneo0-u2e9xs-2b2n.sg7.hyhuawei.com:443?insecure=1&sni=1187bdf2-tpneo0-u2e9xs-2b2n.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-7bad19671297da924c6eee785492bc50
-
-# Tested at: 2026-12-03 19:37:00 | Response: 0.850s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@11a8edc9-tmm5c0-trg4wh-z65w.sg7.hyhuawei.com:443?insecure=1&sni=11a8edc9-tmm5c0-trg4wh-z65w.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-e054ed71d0189b73a67f28d45e0e7515
-
-# Tested at: 2026-12-03 19:37:00 | Response: 0.810s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-60bb083cc8f71dc9fd71d39140c70fc4
-
-# Tested at: 2026-12-03 19:37:00 | Response: 0.955s | IP: 129.159.156.109 | Country: 🇮🇱 Israel - IL
-hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#%F0%9F%87%AE%F0%9F%87%B1IL-560a74e6778a7f9dd89b9926439b7692
-
-# Tested at: 2026-12-03 19:37:00 | Response: 1.510s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://a4c9b7cc-a816-11ed-9f65-f23c9164ca5d@120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com:443?sni=120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-cdd66db7143a3e820446163c76625fde
-
-# Tested at: 2026-12-03 19:37:01 | Response: 2.102s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40e084d6-0316-11f0-90e2-f23c913c8d2b@11b15510-tpneo0-u0aht1-1rz5s.hk3.hyhuawei.com:443?sni=11b15510-tpneo0-u0aht1-1rz5s.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-3d3243d84bab735a02cb15ddbd6d290b
-
-# Tested at: 2026-12-03 19:37:02 | Response: 0.311s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-9f2162342ce1f867c6e28965537f2d1c
-
-# Tested at: 2026-12-03 19:37:02 | Response: 0.418s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+# Tested at: 2026-12-04 11:47:45 | Response: 0.609s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337?sni=off#%F0%9F%87%AC%F0%9F%87%A7GB-d69e7c324166c99d86a51838cf264b47
 
-# Tested at: 2026-12-03 19:37:03 | Response: 0.588s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com:443?sni=12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-60c9488f813762ea75649436e06b7f88
+# Tested at: 2026-12-04 11:47:45 | Response: 0.612s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi%23#%F0%9F%87%AC%F0%9F%87%A7GB-79c4e157d316edf64918ba4695cd5252
 
-# Tested at: 2026-12-03 19:37:05 | Response: 0.566s | IP: 13.36.234.11 | Country: 🇫🇷 France - FR
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7FR-868fc9342adee18674b2d623b39b0582
+# Tested at: 2026-12-04 11:47:45 | Response: 0.640s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-60bb083cc8f71dc9fd71d39140c70fc4
 
-# Tested at: 2026-12-03 19:37:05 | Response: 0.521s | IP: 140.238.213.114 | Country: 🇨🇭 Switzerland - CH
-hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=140.238.213.114#%F0%9F%87%A8%F0%9F%87%ADCH-8d7b91951e4c676ff71d78526595c1a0
+# Tested at: 2026-12-04 11:47:45 | Response: 0.550s | IP: 13.36.234.11 | Country: 🇫🇷 France - FR
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7FR-868fc9342adee18674b2d623b39b0582
 
-# Tested at: 2026-12-03 19:37:06 | Response: 0.925s | IP: 137.131.177.121 | Country: 🇧🇷 Brazil - BR
-hysteria2://z/yIxn3sBV03PkAxbnX8rg==@137.131.177.121:20000?obfs=salamander&sni=hy2-br.whuiy.xyz#%F0%9F%87%A7%F0%9F%87%B7BR-ee5e72cafed986164371a382f1fb409e
+# Tested at: 2026-12-04 11:47:45 | Response: 0.851s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@1187bdf2-tpneo0-u2e9xs-2b2n.sg7.hyhuawei.com:443?sni=1187bdf2-tpneo0-u2e9xs-2b2n.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-7bad19671297da924c6eee785492bc50
 
-# Tested at: 2026-12-03 19:37:06 | Response: 0.911s | IP: 132.226.226.189 | Country: 🇰🇷 South Korea - KR
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189#%F0%9F%87%B0%F0%9F%87%B7KR-0fbc74e1d41fc4bd3e8ff8fd28fce715
+# Tested at: 2026-12-04 11:47:45 | Response: 0.691s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi%23#%F0%9F%87%AC%F0%9F%87%A7GB-c61a8a1a40484d39413569f3e699f212
 
-# Tested at: 2026-12-03 19:37:06 | Response: 0.967s | IP: 130.94.6.56 | Country: 🇻🇳 Vietnam - VN
-hysteria2://IeBU0uWcVTBUBNbb@130.94.6.56:56001?sni=vn-ln-1.nebulacloud.win#%F0%9F%87%BB%F0%9F%87%B3VN-f63b881f61b1cb34cffa99bf1ec1515d
+# Tested at: 2026-12-04 11:47:45 | Response: 0.814s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@1329b1ba-tmm5c0-u3xqxa-1q91p.sg7.hyhuawei.com:443?insecure=1&sni=1329b1ba-tmm5c0-u3xqxa-1q91p.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-60ce9d81f4740bb7b7a88f443bafbdbd
 
-# Tested at: 2026-12-03 19:37:06 | Response: 1.090s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:47:45 | Response: 0.961s | IP: 132.226.226.189 | Country: 🇰🇷 South Korea - KR
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?sni=132.226.226.189#%F0%9F%87%B0%F0%9F%87%B7KR-0fbc74e1d41fc4bd3e8ff8fd28fce715
+
+# Tested at: 2026-12-04 11:47:47 | Response: 1.254s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com:443?sni=10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-662983dd359eaaa57721d05e8d65dc50
+
+# Tested at: 2026-12-04 11:47:49 | Response: 0.630s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
 hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@13b1b45d-tmeqo0-tvk1qn-19les.sg7.hyhuawei.com:443?sni=13b1b45d-tmeqo0-tvk1qn-19les.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-32ff263ec9469f79cf1b72a16339e477
 
-# Tested at: 2026-12-03 19:37:06 | Response: 1.573s | IP: 138.2.73.238 | Country: 🇸🇬 Singapore - SG
-hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=138.2.73.238#%F0%9F%87%B8%F0%9F%87%ACSG-5d14eceafef90bab37be0ca40c80d06f
+# Tested at: 2026-12-04 11:47:51 | Response: 0.569s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?sni=128.254.186.82#%F0%9F%87%AC%F0%9F%87%A7GB-99b463928762019cfc15921418934d4b
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.517s | IP: 152.67.75.161 | Country: 🇨🇭 Switzerland - CH
-hysteria2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?insecure=1&obfs=salamander&sni=www.bing.com#%F0%9F%87%A8%F0%9F%87%ADCH-aabffb1a4870fb76f1955b92597e14d0
+# Tested at: 2026-12-04 11:47:51 | Response: 0.574s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.80:13337?sni=uk-tube-01.stre4m.net#%F0%9F%87%AC%F0%9F%87%A7GB-fb50654b1884e94d1917ad315fae6981
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.573s | IP: 2602:fa4f:a30:a70c:ebd3:e5f9:b201:1e6c | Country: 🇯🇵 Japan - JP
-hysteria2://36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6@156.246.93.237:443?sni=jpk.wentibuxiaobuda.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-3cee20cf425f7490d817d204e86373f5
+# Tested at: 2026-12-04 11:47:51 | Response: 0.609s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-f6e4c4fe884386697a03bd1c92350d06
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.668s | IP: 152.70.237.123 | Country: 🇰🇷 South Korea - KR
-hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=152.70.237.123#%F0%9F%87%B0%F0%9F%87%B7KR-fc719af75a65d4384b2bb440eaf0827d
+# Tested at: 2026-12-04 11:47:51 | Response: 0.642s | IP: 140.238.213.114 | Country: 🇨🇭 Switzerland - CH
+hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?sni=off#%F0%9F%87%A8%F0%9F%87%ADCH-8d7b91951e4c676ff71d78526595c1a0
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.725s | IP: 152.69.231.175 | Country: 🇰🇷 South Korea - KR
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?sni=127.0.0.1#%F0%9F%87%B0%F0%9F%87%B7KR-48b13e3757df253f340734997557c063
+# Tested at: 2026-12-04 11:47:51 | Response: 0.700s | IP: 51.38.221.95 | Country: 🇫🇷 France - FR
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AB%F0%9F%87%B7FR-9f2162342ce1f867c6e28965537f2d1c
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.743s | IP: 152.67.115.203 | Country: 🇦🇺 Australia - AU
-hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU-db61505df513590eeb65783174b8b30a
+# Tested at: 2026-12-04 11:47:51 | Response: 0.571s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-a8a69b8874ea477964c4b9e90b3e4d19
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.785s | IP: 152.67.200.82 | Country: 🇰🇷 South Korea - KR
-hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=152-67-200-82.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR-a69e16ea070d1a6a64596d422f3d53e7
+# Tested at: 2026-12-04 11:47:51 | Response: 0.586s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-e4d95062074473afc2639a144a65628d
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.927s | IP: 150.230.229.100 | Country: 🇧🇷 Brazil - BR
+# Tested at: 2026-12-04 11:47:51 | Response: 0.919s | IP: 137.131.177.121 | Country: 🇧🇷 Brazil - BR
+hysteria2://z/yIxn3sBV03PkAxbnX8rg==@137.131.177.121:20000?obfs=salamander&sni=hy2-br.whuiy.xyz#%F0%9F%87%A7%F0%9F%87%B7BR-ee5e72cafed986164371a382f1fb409e
+
+# Tested at: 2026-12-04 11:47:51 | Response: 0.889s | IP: 138.2.73.238 | Country: 🇸🇬 Singapore - SG
+hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%ACSG-5d14eceafef90bab37be0ca40c80d06f
+
+# Tested at: 2026-12-04 11:47:51 | Response: 0.737s | IP: 160.187.100.109 | Country: 🇹🇼 Taiwan - TW
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=whatsapp.com#%F0%9F%87%B9%F0%9F%87%BCTW-dc72673fd5c31a20a8ed1f1a54fe4409
+
+# Tested at: 2026-12-04 11:47:51 | Response: 0.942s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com:443?sni=12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-60c9488f813762ea75649436e06b7f88
+
+# Tested at: 2026-12-04 11:47:51 | Response: 0.816s | IP: 150.230.252.217 | Country: 🇰🇷 South Korea - KR
+hysteria2://9cfc9458e48c028ec03ff86ebc71c744@150.230.252.217:50160?sni=127.0.0.1#%F0%9F%87%B0%F0%9F%87%B7KR-efa1113b05294ddf9856169a6e66bff0
+
+# Tested at: 2026-12-04 11:47:51 | Response: 0.937s | IP: 150.230.252.217 | Country: 🇰🇷 South Korea - KR
+hysteria2://9cfc9458e48c028ec03ff86ebc71c744@150-230-252-217.liao.kdns.fr:50160?sni=127.0.0.1#%F0%9F%87%B0%F0%9F%87%B7KR-ceebf903daa639b81c0eda780b10706c
+
+# Tested at: 2026-12-04 11:47:51 | Response: 1.044s | IP: 31.76.119.64 | Country: 🇩🇪 Germany - DE
+hysteria2://FmoplBoHE6V4ecQNLuvjAOpsNUQGt26_@13.143.137.21:17181?sni=birch64.gazette.help#%F0%9F%87%A9%F0%9F%87%AADE-da21812b20f13ba149760cae16af6286
+
+# Tested at: 2026-12-04 11:47:51 | Response: 0.932s | IP: 151.245.106.49 | Country: 🇰🇷 South Korea - KR
+hysteria2://capadm82c81367:gmjO3BFlQnteYcBo0zyvX4Vv@151.245.106.49:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%B0%F0%9F%87%B7KR-e1f7e5b8aa5ccbb2146ba5629183fcc8
+
+# Tested at: 2026-12-04 11:47:53 | Response: 2.916s | IP: 129.225.181.46 | Country: 🇯🇵 Japan - JP
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=off#%F0%9F%87%AF%F0%9F%87%B5JP-f2d1559883532aaaeaed2780b642f625
+
+# Tested at: 2026-12-04 11:47:54 | Response: 0.402s | IP: 185.170.153.30 | Country: 🇺🇸 United States - US
+hysteria2://9027541105:bca8f67c-0d34-4e9d-9417-f3783cd1b945@13.143.195.46:443?sni=bts.com#%F0%9F%87%BA%F0%9F%87%B8US-5b9a678f444df764cee2667efe9a72ee
+
+# Tested at: 2026-12-04 11:47:54 | Response: 0.322s | IP: 150.230.229.100 | Country: 🇧🇷 Brazil - BR
 hysteria2://CyG0RFxMjzs41uQD4OLuHQ==@150.230.229.100:20000?obfs=salamander&sni=hy2-br2.whuiy.xyz#%F0%9F%87%A7%F0%9F%87%B7BR-cd1e00d7d5e4d404cac4f268ce2e7e34
 
-# Tested at: 2026-12-03 19:37:12 | Response: 0.959s | IP: 150.230.252.217 | Country: 🇰🇷 South Korea - KR
-hysteria2://9cfc9458e48c028ec03ff86ebc71c744@150.230.252.217:50160?sni=150-230-252-217.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR-efa1113b05294ddf9856169a6e66bff0
+# Tested at: 2026-12-04 11:47:57 | Response: 0.611s | IP: 2a05:4140:3::209c | Country: 🇮🇹 Italy - IT
+hysteria2://2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a@152.89.168.51:40000?sni=genshin-v4-italy.damaoooo.com#%F0%9F%87%AE%F0%9F%87%B9IT-cb8fba9c473c418782be2f261b8364db
 
-# Tested at: 2026-12-03 19:37:12 | Response: 1.057s | IP: 150.230.252.217 | Country: 🇰🇷 South Korea - KR
-hysteria2://9cfc9458e48c028ec03ff86ebc71c744@150-230-252-217.liao.kdns.fr:50160?insecure=1&sni=150-230-252-217.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR-ceebf903daa639b81c0eda780b10706c
+# Tested at: 2026-12-04 11:47:57 | Response: 0.578s | IP: 156.246.93.237 | Country: 🇯🇵 Japan - JP
+hysteria2://36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6@156.246.93.237:443?sni=jpk.wentibuxiaobuda.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-3cee20cf425f7490d817d204e86373f5
 
-# Tested at: 2026-12-03 19:37:12 | Response: 1.134s | IP: 152.69.231.175 | Country: 🇰🇷 South Korea - KR
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160?sni=127.0.0.1#%F0%9F%87%B0%F0%9F%87%B7KR-eece13195341d36e8bc242167ae3d5cf
+# Tested at: 2026-12-04 11:47:57 | Response: 0.675s | IP: 152.70.237.123 | Country: 🇰🇷 South Korea - KR
+hysteria2://maintell@152.70.237.123:2053?sni=bing.comsocks5%253a%252f%252f152.70.237.238%253a3128#%F0%9F%87%B0%F0%9F%87%B7KR-fc719af75a65d4384b2bb440eaf0827d
 
-# Tested at: 2026-12-03 19:37:12 | Response: 1.384s | IP: 159.13.55.48 | Country: 🇦🇺 Australia - AU
+# Tested at: 2026-12-04 11:47:57 | Response: 0.742s | IP: 152.67.115.203 | Country: 🇦🇺 Australia - AU
+hysteria2://633bc3be486b646190661ac2387c150a@152.67.115.203:443?insecure=1&obfs=salamander&sni=www.bing.com#%F0%9F%87%A6%F0%9F%87%BAAU-db61505df513590eeb65783174b8b30a
+
+# Tested at: 2026-12-04 11:47:57 | Response: 1.015s | IP: 152.67.200.82 | Country: 🇰🇷 South Korea - KR
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?sni=152-67-200-82.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR-a69e16ea070d1a6a64596d422f3d53e7
+
+# Tested at: 2026-12-04 11:47:57 | Response: 1.026s | IP: 152.69.231.175 | Country: 🇰🇷 South Korea - KR
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152.69.231.175#%F0%9F%87%B0%F0%9F%87%B7KR-48b13e3757df253f340734997557c063
+
+# Tested at: 2026-12-04 11:47:57 | Response: 0.860s | IP: 2a05:541:141:56::1 | Country: 🇵🇱 Poland - PL
+hysteria2://ab92c3c2-8ffa-4818-a54b-d901b00e348b@147.45.126.191:443?sni=barnaul.autorazbor.org#%F0%9F%87%B5%F0%9F%87%B1PL-06c419169063f730177bc0a7c1a02910
+
+# Tested at: 2026-12-04 11:47:57 | Response: 1.208s | IP: 152.69.231.175 | Country: 🇰🇷 South Korea - KR
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152-69-231-175.liao.kdns.fr:50160?insecure=1&sni=152-69-231-175.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7KR-eece13195341d36e8bc242167ae3d5cf
+
+# Tested at: 2026-12-04 11:47:58 | Response: 1.022s | IP: 159.13.55.48 | Country: 🇦🇺 Australia - AU
 hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?obfs=salamander&sni=hy2-au2.whuiy.xyz#%F0%9F%87%A6%F0%9F%87%BAAU-fa916dcf2368e180c2ef99e4ec39af54
 
-# Tested at: 2026-12-03 19:37:17 | Response: 2.700s | IP: 152.32.254.68 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?obfs=salamander&sni=nas.aizhzo.com#%F0%9F%87%AD%F0%9F%87%B0HK-265837b4d916771c9efd660f3ed897ec
-
-# Tested at: 2026-12-03 19:37:21 | Response: 0.349s | IP: 172.87.24.53 | Country: 🇺🇸 United States - US
-hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1&sni=hy2k2p.local#%F0%9F%87%BA%F0%9F%87%B8US-e00a08c362fdc3195d506f0030dabcbf
-
-# Tested at: 2026-12-03 19:37:21 | Response: 0.463s | IP: 171.22.183.158 | Country: 🇳🇱 The Netherlands - NL
+# Tested at: 2026-12-04 11:48:05 | Response: 0.553s | IP: 171.22.183.158 | Country: 🇳🇱 The Netherlands - NL
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1NL-0a11ed66d8a64d889ec3db0e42c85b81
 
-# Tested at: 2026-12-03 19:37:22 | Response: 1.082s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:48:06 | Response: 0.801s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@172.236.139.236:443?sni=b6ed6d0d-tpneo0-u10a65-1os43.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 0.801s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@172.236.139.236:443?sni=6eb43d1f-tmeqo0-0-1jcwu.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 0.804s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@172.236.139.236:443?sni=69d9117a-tpneo0-uaf248-1c9em.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 0.807s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@172.236.139.236:443?sni=94493f48-tpneo0-tsr0am-z93q.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 0.814s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@172.236.139.236:443?sni=1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 0.807s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@172.236.139.236:443?insecure=1&sni=0259fa63-tmm5c0-tvb36r-1qwom.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 0.810s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@172.236.139.236:443?sni=cd09688e-tpneo0-twnp5a-ahsb.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.025s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@172.236.139.236:443?sni=911c764f-tpneo0-tubliy-1la7v.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.094s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@16113553-tmm5c0-twuk0i-1hzyr.nw4.hyhuawei.com:443?sni=16113553-tmm5c0-twuk0i-1hzyr.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-b5ad05fc71bfdb2fe9bdf245a5d7071f
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.048s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@172.236.139.236:443?sni=4b5512c3-tmm5c0-trnd2c-jjv2.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.015s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@172.236.139.236:443?sni=4a453e27-tm96o0-tnggms-6gn6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.021s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@172.236.139.236:443?sni=335ff608-tpneo0-tujecz-1qkeg.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.024s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://bd515574-3b10-11ee-ac14-f23c9164ca5d@172.236.139.236:443?sni=c6f158b6-tpneo0-tu0ezx-1m7l4.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:06 | Response: 1.068s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
 hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@16647464-tmm5c0-u2e9xs-2b2n.sg7.hyhuawei.com:443?insecure=1&sni=16647464-tmm5c0-u2e9xs-2b2n.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-c471225c22b9489e6914e16a16ab911c
 
-# Tested at: 2026-12-03 19:37:22 | Response: 0.405s | IP: 160.187.100.109 | Country: 🇹🇼 Taiwan - TW
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BCTW-dc72673fd5c31a20a8ed1f1a54fe4409
+# Tested at: 2026-12-04 11:48:07 | Response: 1.031s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@172.236.139.236:443?sni=9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
 
-# Tested at: 2026-12-03 19:37:23 | Response: 1.153s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@15f8e1a9-tpsyo0-tqsp0c-1imi4.nw4.hyhuawei.com:443?insecure=1&sni=15f8e1a9-tpsyo0-tqsp0c-1imi4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-489dd03a729b36412b8d0a2e079a6fb1
+# Tested at: 2026-12-04 11:48:07 | Response: 0.803s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@172.236.139.236:443?sni=597c48d9-tpneo0-u3xqxa-1q91p.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
 
-# Tested at: 2026-12-03 19:37:23 | Response: 1.036s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@172.236.139.236:443?sni=014dd758-tmm5c0-tpda83-1lkbs.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+# Tested at: 2026-12-04 11:48:08 | Response: 0.116s | IP: 172.87.24.53 | Country: 🇺🇸 United States - US
+hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?sni=172.87.24.53#%F0%9F%87%BA%F0%9F%87%B8US-e00a08c362fdc3195d506f0030dabcbf
 
-# Tested at: 2026-12-03 19:37:24 | Response: 0.812s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com:443?sni=1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-53da23ab4824486f3b3f7e9425179f7f
+# Tested at: 2026-12-04 11:48:08 | Response: 0.795s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://f609abb4-ed17-11ee-9fa2-f23c9164ca5d@172.236.139.236:443?sni=88d1ff89-tpneo0-txfm0f-1qxa1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
 
-# Tested at: 2026-12-03 19:37:28 | Response: 0.207s | IP: 179.254.94.184 | Country: 🇺🇸 United States - US
-hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1&sni=179.254.94.184#%F0%9F%87%BA%F0%9F%87%B8US-8ecf24262941500d4c5f073ac6391a8d
+# Tested at: 2026-12-04 11:48:08 | Response: 0.804s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@172.236.139.236:443?sni=90d8cc5f-tpneo0-tv7dx2-py5w.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
 
-# Tested at: 2026-12-03 19:37:28 | Response: 0.275s | IP: 178.17.58.55 | Country: 🇩🇪 Germany - DE
-hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#%F0%9F%87%A9%F0%9F%87%AADE-aa9f63d7c727a585b4aebee12165292b
+# Tested at: 2026-12-04 11:48:08 | Response: 0.408s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@172.236.139.236:443?sni=27ade3be-tpneo0-u5ip77-duku.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
 
-# Tested at: 2026-12-03 19:37:28 | Response: 0.843s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com:443?sni=1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-77cd045121cd4b6b57ff6bb14079b45f
+# Tested at: 2026-12-04 11:48:08 | Response: 0.638s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@172.236.139.236:443?sni=c1f25bdb-tmm5c0-tmj4pk-1kcpe.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
 
-# Tested at: 2026-12-03 19:37:30 | Response: 2.507s | IP: 179.61.138.145 | Country: 🇩🇪 Germany - DE
+# Tested at: 2026-12-04 11:48:09 | Response: 0.405s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@172.236.139.236:443?sni=fc705c74-tmm5c0-tonrqx-1khwf.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cf4766764e56d7692afa8f6cc4a5bda3
+
+# Tested at: 2026-12-04 11:48:12 | Response: 0.577s | IP: 2.26.87.58 | Country: 🇫🇮 Finland - FI
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?sni=fi.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AEFI-71fd5f8d75df073e7ac10aa28953fcef
+
+# Tested at: 2026-12-04 11:48:12 | Response: 0.509s | IP: 179.61.138.145 | Country: 🇩🇪 Germany - DE
 hysteria2://vPNJey@179.61.138.145:36264?insecure=1&obfs=salamander&sni=de2.jey.cc.cd#%F0%9F%87%A9%F0%9F%87%AADE-a923e977f3abb1639715ad7b12193f8a
 
-# Tested at: 2026-12-03 19:37:36 | Response: 0.845s | IP: 193.122.106.29 | Country: 🇰🇷 South Korea - KR
+# Tested at: 2026-12-04 11:48:12 | Response: 0.720s | IP: 179.254.94.184 | Country: 🇺🇸 United States - US
+hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?sni=179.254.94.184#%F0%9F%87%BA%F0%9F%87%B8US-8ecf24262941500d4c5f073ac6391a8d
+
+# Tested at: 2026-12-04 11:48:12 | Response: 0.257s | IP: 178.17.58.55 | Country: 🇩🇪 Germany - DE
+hysteria2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?insecure=1&sni=de-tg.fastlanehosting.ru#%F0%9F%87%A9%F0%9F%87%AADE-aa9f63d7c727a585b4aebee12165292b
+
+# Tested at: 2026-12-04 11:48:12 | Response: 1.028s | IP: 18.143.172.78 | Country: 🇸🇬 Singapore - SG
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%ACSG-cf9fc99cbd52de235b63a46bb4c0ed64
+
+# Tested at: 2026-12-04 11:48:13 | Response: 0.802s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com:443?sni=1799c380-tpneo0-twuk0i-1hzyr.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-77cd045121cd4b6b57ff6bb14079b45f
+
+# Tested at: 2026-12-04 11:48:18 | Response: 0.649s | IP: 193.122.106.29 | Country: 🇰🇷 South Korea - KR
 hysteria2://C0DD7bgChaltqnh/T2az6ijM@193.122.106.29:20000?obfs=salamander&sni=hy2-kr.whuiy.xyz#%F0%9F%87%B0%F0%9F%87%B7KR-03855d6fa1b80966539ead8fd36d8024
 
-# Tested at: 2026-12-03 19:37:36 | Response: 1.166s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@203.198.86.142:443?sni=baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:18 | Response: 0.891s | IP: 192.253.229.199 | Country: 🇺🇸 United States - US
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443?sni=vpn-hk-004.fastervpn.world#%F0%9F%87%BA%F0%9F%87%B8US-2de3d9ecac254b90f0c5ff930cb52fa1
 
-# Tested at: 2026-12-03 19:37:39 | Response: 0.448s | IP: 198.247.124.187 | Country: 🇺🇸 United States - US
-hysteria2://dongtaiwang.com@198.247.124.187:23456?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US-c838fcb6f3faaccaa9a99939174d3d8f
+# Tested at: 2026-12-04 11:48:18 | Response: 0.874s | IP: 144.31.235.239 | Country: 🇸🇪 Sweden - SE
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AASE-4466837c5352e93b2d31725a5f89e66a
 
-# Tested at: 2026-12-03 19:37:40 | Response: 1.204s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@1a89d2c7-tpneo0-tv7zgh-1ijh5.nw4.hyhuawei.com:443?sni=1a89d2c7-tpneo0-tv7zgh-1ijh5.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-f1b600ab5d4878c16f8668bf2013cb6e
+# Tested at: 2026-12-04 11:48:18 | Response: 0.989s | IP: 201.58.190.104 | Country: 🇺🇸 United States - US
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.26.6.2:443?sni=pl.alderfield.apruxdomain.xyz#%F0%9F%87%BA%F0%9F%87%B8US-43d96ff286928520d5a39c77d43a4424
 
-# Tested at: 2026-12-03 19:37:40 | Response: 1.331s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://28213b50-7ed5-11ee-add6-f23c91369f2d@19a7f8ba-tmm5c0-tqgocx-1plv4.nw4.hyhuawei.com:443?sni=19a7f8ba-tmm5c0-tqgocx-1plv4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-c8f5d121bd770fb02fef79243c83a02d
+# Tested at: 2026-12-04 11:48:19 | Response: 1.288s | IP: 194.61.31.126 | Country: 🇮🇳 India - IN
+hysteria2://capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8447?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AE%F0%9F%87%B3IN-585e782131d057577f398d5c6f7844df
 
-# Tested at: 2026-12-03 19:37:41 | Response: 0.763s | IP: 202.146.222.89 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=t.me#%F0%9F%87%AD%F0%9F%87%B0HK-6e9e6d57b98f17c924ec495b37de7bb2
+# Tested at: 2026-12-04 11:48:20 | Response: 2.457s | IP: 144.31.235.191 | Country: 🇸🇪 Sweden - SE
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?sni=se.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AASE-33031a3f8f85b99606d31c2737d7ecf3
 
-# Tested at: 2026-12-03 19:37:41 | Response: 0.869s | IP: 202.146.222.29 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=202.146.222.29#%F0%9F%87%AD%F0%9F%87%B0HK-7e30a23af38abeb1b638aada29ab0a5c
+# Tested at: 2026-12-04 11:48:20 | Response: 2.806s | IP: 2a02:6ea0:da15::2 | Country: 🇷🇴 Romania - RO
+hysteria2://gf1:gfhysteria2024@185.156.44.99:443?insecure=1&sni=185.156.44.99#%F0%9F%87%B7%F0%9F%87%B4RO-efa602576433d535ea1a1a9c71077062
 
-# Tested at: 2026-12-03 19:37:42 | Response: 0.947s | IP: 202.146.222.174 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.174:443?insecure=1&sni=https%253A%252F%252Ft.me%252FWangCai2%25F0%259F%2587%25A8%25F0%259F%2587%25B3#%F0%9F%87%AD%F0%9F%87%B0HK-ecdfd52f7ea9446d359b4d8473aa33f2
+# Tested at: 2026-12-04 11:48:20 | Response: 0.908s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@193d0c41-tm96o0-tnggms-6gn6.nw4.hyhuawei.com:443?insecure=1&sni=193d0c41-tm96o0-tnggms-6gn6.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-20737013dbcdade180504f16cfbc020f
 
-# Tested at: 2026-12-03 19:37:42 | Response: 2.904s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com:443?sni=19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-665bd8c300d19e629f3a4a736b137cf2
+# Tested at: 2026-12-04 11:48:21 | Response: 0.852s | IP: 2a05:541:104:f8::1 | Country: 🇫🇷 France - FR
+hysteria2://ab92c3c2-8ffa-4818-a54b-d901b00e348b@194.113.235.224:443?sni=voronezh.autorazbor.org#%F0%9F%87%AB%F0%9F%87%B7FR-cf0b2555fad7e9f624a95b99f784a75f
 
-# Tested at: 2026-12-03 19:37:42 | Response: 1.483s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@203.198.86.142:443?sni=fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:24 | Response: 0.439s | IP: 198.247.124.187 | Country: 🇺🇸 United States - US
+hysteria2://dongtaiwang.com@198.247.124.187:23456?sni=198.247.124.187#%F0%9F%87%BA%F0%9F%87%B8US-c838fcb6f3faaccaa9a99939174d3d8f
 
-# Tested at: 2026-12-03 19:37:43 | Response: 1.998s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5acc7a7c-d7ea-11eb-8673-f23c9164ca5d@20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com:443?sni=20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-a0712aad5891d29a89adcefa6a28a2f7
+# Tested at: 2026-12-04 11:48:24 | Response: 1.076s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@1aa4c1e2-tmeqo0-trnd2c-jjv2.sg7.hyhuawei.com:443?sni=1aa4c1e2-tmeqo0-trnd2c-jjv2.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-6a2eee66fe954d9785ebead27257392a
 
-# Tested at: 2026-12-03 19:37:43 | Response: 1.305s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com:443?insecure=1&sni=1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-a6199d67b82efd4c7e3a2767ebefb85b
+# Tested at: 2026-12-04 11:48:24 | Response: 1.010s | IP: 202.146.222.29 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:24 | Response: 0.994s | IP: 202.146.222.174 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.174:443?sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0HK-ecdfd52f7ea9446d359b4d8473aa33f2
 
-# Tested at: 2026-12-03 19:37:44 | Response: 0.587s | IP: 202.146.222.54 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:24 | Response: 1.065s | IP: 202.146.222.54 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0HK-46f287618ba0b00d6b36845097a5987d
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.090s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://c1785de0-212f-11ef-92aa-f23c9164ca5d@203.198.86.142:443?sni=71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=https%253a%252f%252ft.me%252fwangcai2%25ef%25bf%25bd%25ef%25bf%25bd%25ef%25bf%25bd%25ef%25bf%25bd#%F0%9F%87%AD%F0%9F%87%B0HK-7e30a23af38abeb1b638aada29ab0a5c
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.102s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@20ed6fdf-tpneo0-ttx5yr-1j0y6.nw4.hyhuawei.com:443?insecure=1&sni=20ed6fdf-tpneo0-ttx5yr-1j0y6.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-cb831d7de7133761485dce0a2494e889
+# Tested at: 2026-12-04 11:48:25 | Response: 1.153s | IP: 31.76.78.173 | Country: 🇳🇱 The Netherlands - NL
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443?sni=nl.alderfield.apruxdomain.xyz#%F0%9F%87%B3%F0%9F%87%B1NL-7047754e2247ea7de67c271bbfb5bbfc
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.107s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://adbd0a82-3336-11ed-bd7c-f23c913c8d2b@203.198.86.142:443?sni=8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:25 | Response: 1.106s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@203.198.86.142:443?sni=b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.027s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@203.198.86.142:443?sni=818667a4-tmm5c0-tpsg94-1jbj0.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:25 | Response: 0.994s | IP: 202.146.222.89 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=https%253a%252f%252ft.me%252fclashv8#%F0%9F%87%AD%F0%9F%87%B0HK-6e9e6d57b98f17c924ec495b37de7bb2
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.142s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@203.198.86.142:443?sni=c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:25 | Response: 1.563s | IP: 194.61.31.126 | Country: 🇮🇳 India - IN
+hysteria2://capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AE%F0%9F%87%B3IN-22b9b9932bebcbffc8a2efc7c02f8832
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.056s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6857f1bc-f27b-11ea-87ad-f23c913c8d2b@203.198.86.142:443?sni=dc5d989c-tmm5c0-tzxeoy-hns7.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:27 | Response: 0.521s | IP: 194.61.31.126 | Country: 🇮🇳 India - IN
+hysteria2://capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8445?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AE%F0%9F%87%B3IN-0c6a0ee5030d96ea163bff33b4ba8b37
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.057s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bd515574-3b10-11ee-ac14-f23c9164ca5d@203.198.86.142:443?sni=7c629764-tpneo0-tu0ezx-1m7l4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 1.058s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@203.198.86.142:443?sni=d2951011-tpneo0-u1q5od-t6fv.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 1.059s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@203.198.86.142:443?sni=6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 1.088s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@203.198.86.142:443?sni=0499fc3f-tmkao0-tnnrly-g43g.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 1.103s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@203.198.86.142:443?sni=9a07c316-tmkao0-u1vxv2-v3c2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 1.106s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@203.198.86.142:443?sni=10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 1.283s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:29 | Response: 0.651s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://40e084d6-0316-11f0-90e2-f23c913c8d2b@203.198.86.142:443?sni=ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.298s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3437f34e-1b77-11eb-8684-f23c913c8d2b@203.198.86.142:443?sni=3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:33 | Response: 0.581s | IP: 209.33.171.73 | Country: 🇯🇵 Japan - JP
+hysteria2://d283bbfe-d5cd-4576-bc1a-630a7a5ad829@209.33.171.73:443?sni=counterorder.newbuzideas.org#%F0%9F%87%AF%F0%9F%87%B5JP-1a8dfc2d9ff9f5ccdd05db0ce0232b12
 
-# Tested at: 2026-12-03 19:37:51 | Response: 1.296s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@203.198.86.142:443?sni=95b2376e-tpneo0-twjnjx-1q9g2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:34 | Response: 2.063s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@203.198.86.142:443?sni=38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:51 | Response: 0.414s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@203.198.86.142:443?sni=a30d91ee-tmm5c0-ttx5yr-1j0y6.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:51 | Response: 0.648s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@203.198.86.142:443?sni=fa86aac8-tmeqo0-0-1imi4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:52 | Response: 1.271s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://a18ef18e-293a-11ef-b76e-f23c91cfbbc9@203.198.86.142:443?sni=f9d6cf3f-tpneo0-u1dafb-1ro8s.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:52 | Response: 1.080s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@203.198.86.142:443?sni=88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:52 | Response: 1.065s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@203.198.86.142:443?sni=ea47f944-tmm5c0-tv7dx2-py5w.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:52 | Response: 2.685s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@203.198.86.142:443?sni=aa4217ca-tpneo0-tphxte-1h5u7.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
-
-# Tested at: 2026-12-03 19:37:52 | Response: 1.275s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:34 | Response: 2.125s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@203.198.86.142:443?sni=903a2ce6-tpneo0-u3xqxa-1q91p.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:53 | Response: 0.995s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://19dd9c70-e4a5-11ed-8347-f23c9164ca5d@203.198.86.142:443?sni=273d1420-tmm5c0-tug19l-1go3q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+# Tested at: 2026-12-04 11:48:34 | Response: 2.140s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@203.198.86.142:443?sni=54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:53 | Response: 0.439s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:34 | Response: 2.194s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@203.198.86.142:443?sni=59d3c036-tpneo0-tvh2gy-1qzi1.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.213s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@203.198.86.142:443?sni=c39e9624-tmm5c0-twnp5a-ahsb.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.232s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@203.198.86.142:443?sni=0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.247s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://f13f964e-f06c-11ec-a858-f23c91cfbbc9@203.198.86.142:443?sni=46b75bde-tpneo0-tt2yf5-1j61y.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.281s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://bd515574-3b10-11ee-ac14-f23c9164ca5d@203.198.86.142:443?sni=7c629764-tpneo0-tu0ezx-1m7l4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.281s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://5acc7a7c-d7ea-11eb-8673-f23c9164ca5d@203.198.86.142:443?sni=7613bf60-tpneo0-u1dz9j-12hj8.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.127s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://20f87b02-0eaa-11eb-8684-f23c913c8d2b@203.198.86.142:443?sni=d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.284s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@203.198.86.142:443?sni=6b198304-tpneo0-ttxkqc-e06r.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.139s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://6857f1bc-f27b-11ea-87ad-f23c913c8d2b@203.198.86.142:443?sni=ec12f682-tpneo0-tzxeoy-hns7.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.319s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@203.198.86.142:443?sni=cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.345s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@203.198.86.142:443?sni=bbe93722-tpneo0-u6diit-1rfon.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:34 | Response: 2.371s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@203.198.86.142:443?sni=8d42e2c7-tpneo0-tvk1qn-19les.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:35 | Response: 1.879s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@203.198.86.142:443?sni=25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:56 | Response: 0.264s | IP: 23.94.78.254 | Country: 🇺🇸 United States - US
-hysteria2://8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6@23.94.78.254:443?insecure=1&sni=dl2.yuanshicheng.com#%F0%9F%87%BA%F0%9F%87%B8US-2657cafa0c5233e0ad5d68f91db6af8e
+# Tested at: 2026-12-04 11:48:35 | Response: 2.211s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@203.198.86.142:443?sni=fa86aac8-tmeqo0-0-1imi4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:57 | Response: 0.834s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@2580fc16-tmm5c0-tn28ki-mv7m.sg7.hyhuawei.com:443?insecure=1&sni=2580fc16-tmm5c0-tn28ki-mv7m.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-afe4e5e8384c2a6e5fd2062a283f37f4
+# Tested at: 2026-12-04 11:48:36 | Response: 0.850s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://d6e1207c-f41a-11ef-9495-f23c91cfbbc9@203.198.86.142:443?sni=78a05dda-tpneo0-tzzpok-1sllg.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:57 | Response: 0.832s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://526a1128-7487-11ee-9bca-f23c913c8d2b@26fa62ff-tmm5c0-tpw4i4-1pckg.sg7.hyhuawei.com:443?insecure=1&sni=26fa62ff-tmm5c0-tpw4i4-1pckg.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ff9c2e4ceb925a431abee308ae80f778
+# Tested at: 2026-12-04 11:48:36 | Response: 0.860s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@203.198.86.142:443?insecure=1&sni=a30d91ee-tmm5c0-ttx5yr-1j0y6.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:57 | Response: 0.865s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com:443?sni=25c32c74-tpneo0-uaf248-1c9em.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-e72355436694a8f831208a8d95442aa3
+# Tested at: 2026-12-04 11:48:36 | Response: 0.947s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://28213b50-7ed5-11ee-add6-f23c91369f2d@203.198.86.142:443?sni=07789c48-tpneo0-tqgocx-1plv4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:57 | Response: 0.942s | IP: 24.233.8.109 | Country: 🇺🇸 United States - US
-hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US-41259936ee6ae31763fa0a2c900eb23a
+# Tested at: 2026-12-04 11:48:36 | Response: 1.982s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@203.198.86.142:443?sni=f6438f1c-tpneo0-u7lsyt-1khwf.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
 
-# Tested at: 2026-12-03 19:37:57 | Response: 0.916s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:36 | Response: 1.079s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@203.198.86.142:443?sni=29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:36 | Response: 1.948s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@203.198.86.142:443?sni=48aab474-tpneo0-trpvht-1ey07.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:36 | Response: 1.094s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@203.198.86.142:443?sni=269c67f1-tpneo0-u10a65-1os43.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:37 | Response: 1.983s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@203.198.86.142:443?sni=7fdd21d0-tpneo0-tpsg94-1jbj0.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:37 | Response: 1.127s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@203.198.86.142:443?sni=9a07c316-tmkao0-u1vxv2-v3c2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:37 | Response: 1.257s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@203.198.86.142:443?sni=7f6f42fd-tpneo0-ttyjoe-ieln.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:37 | Response: 2.252s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://3437f34e-1b77-11eb-8684-f23c913c8d2b@203.198.86.142:443?sni=3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:38 | Response: 2.031s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@203.198.86.142:443?sni=12b8b775-tnlc00-u6l8xy-g43g.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:38 | Response: 1.229s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://a4c9b7cc-a816-11ed-9f65-f23c9164ca5d@203.198.86.142:443?sni=d1d96090-tpneo0-tsr0v9-4lg6.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:39 | Response: 0.601s | IP: 212.227.235.66 | Country: 🇪🇸 Spain - ES
+hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AA%F0%9F%87%B8ES-bb6e51139826da152a51d35c286e5864
+
+# Tested at: 2026-12-04 11:48:39 | Response: 0.628s | IP: 212.227.235.66 | Country: 🇪🇸 Spain - ES
+hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8447?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AA%F0%9F%87%B8ES-626e29b34e6c1dd01059435daf764339
+
+# Tested at: 2026-12-04 11:48:39 | Response: 0.639s | IP: 212.227.235.66 | Country: 🇪🇸 Spain - ES
+hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8446?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AA%F0%9F%87%B8ES-64928d78c9fe0cb1497e7bce910d67d9
+
+# Tested at: 2026-12-04 11:48:39 | Response: 0.642s | IP: 212.227.235.66 | Country: 🇪🇸 Spain - ES
+hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8445?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AA%F0%9F%87%B8ES-edd5e872d2c14f31c118555f1b279ec0
+
+# Tested at: 2026-12-04 11:48:39 | Response: 1.645s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@203.198.86.142:443?sni=cdee86d8-tpneo0-tsr0am-z93q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:39 | Response: 1.925s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@203.198.86.142:443?sni=e9cff406-tpneo0-tvb36r-1qwom.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:40 | Response: 1.628s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@203.198.86.142:443?sni=72755f9b-tpneo0-tsdg75-tlhh.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-256159cd392c2fe355e03176739aef19
+
+# Tested at: 2026-12-04 11:48:40 | Response: 0.752s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com:443?sni=29e91103-tpneo0-u2e9xs-2b2n.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-996c5c5cc16e53db011a958ecfdb4452
 
-# Tested at: 2026-12-03 19:37:57 | Response: 0.974s | IP: 23.141.172.229 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://ePPsH1bMFD@23.141.172.229:50541?insecure=1&sni=is1-ssl.mzstatic.com#%F0%9F%87%AD%F0%9F%87%B0HK-5b7ff552060d3f27bf5887f81df7943c
+# Tested at: 2026-12-04 11:48:40 | Response: 1.053s | IP: 23.94.78.254 | Country: 🇺🇸 United States - US
+hysteria2://8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6@23.94.78.254:443?sni=23.94.78.254#%F0%9F%87%BA%F0%9F%87%B8US-2657cafa0c5233e0ad5d68f91db6af8e
 
-# Tested at: 2026-12-03 19:37:57 | Response: 1.139s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@26227f83-tpneo0-twj07b-fm2v.nw4.hyhuawei.com:443?sni=26227f83-tpneo0-twj07b-fm2v.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-d5c459f0f5173319ba3895aaf5edbbf3
+# Tested at: 2026-12-04 11:48:40 | Response: 0.819s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://526a1128-7487-11ee-9bca-f23c913c8d2b@26fa62ff-tmm5c0-tpw4i4-1pckg.sg7.hyhuawei.com:443?insecure=1&sni=26fa62ff-tmm5c0-tpw4i4-1pckg.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ff9c2e4ceb925a431abee308ae80f778
 
-# Tested at: 2026-12-03 19:37:58 | Response: 2.011s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bb85e074-b0c2-11ea-ad28-f23c913c8d2b@29e1f1ee-tmm5c0-tncdxq-m0b9.hk3.hyhuawei.com:443?insecure=1&sni=29e1f1ee-tmm5c0-tncdxq-m0b9.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-600e39700991c74c2b3ec607c2be61bb
+# Tested at: 2026-12-04 11:48:40 | Response: 0.807s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://20f87b02-0eaa-11eb-8684-f23c913c8d2b@21831a82-tpsyo0-tphvvu-gacy.sg7.hyhuawei.com:443?insecure=1&sni=21831a82-tpsyo0-tphvvu-gacy.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-1eeb6855b5b938ee8b282e02114ee822
 
-# Tested at: 2026-12-03 19:37:58 | Response: 1.069s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@23ce6534-tpneo0-tuklme-ueq.sg7.hyhuawei.com:443?sni=23ce6534-tpneo0-tuklme-ueq.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ed5c876a58aa70a291710cd24670f130
+# Tested at: 2026-12-04 11:48:41 | Response: 1.557s | IP: 24.233.8.109 | Country: 🇺🇸 United States - US
+hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8US-41259936ee6ae31763fa0a2c900eb23a
 
-# Tested at: 2026-12-03 19:37:58 | Response: 2.666s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@269c67f1-tpneo0-u10a65-1os43.nw4.hyhuawei.com:443?sni=269c67f1-tpneo0-u10a65-1os43.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-06caf919298b1df1a0cf543126dc03d1
+# Tested at: 2026-12-04 11:48:41 | Response: 2.989s | IP: 23.141.172.229 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://ePPsH1bMFD@23.141.172.229:50541?sni=is1-ssl.mzstatic.com#%F0%9F%87%AD%F0%9F%87%B0HK-5b7ff552060d3f27bf5887f81df7943c
 
-# Tested at: 2026-12-03 19:38:00 | Response: 1.173s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com:443?insecure=1&sni=2193972c-tmkao0-u1vxv2-v3c2.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-473ba3c65d8d603513e23f288e0de2b7
+# Tested at: 2026-12-04 11:48:42 | Response: 0.800s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://c1785de0-212f-11ef-92aa-f23c9164ca5d@26bb7a19-tpsyo0-tyn7s3-1q3dm.sg7.hyhuawei.com:443?insecure=1&sni=26bb7a19-tpsyo0-tyn7s3-1q3dm.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-e69baf5b4ff57815776e5dabdb1b9291
 
-# Tested at: 2026-12-03 19:38:02 | Response: 0.210s | IP: 3.16.50.88 | Country: 🇺🇸 United States - US
+# Tested at: 2026-12-04 11:48:42 | Response: 0.792s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://28213b50-7ed5-11ee-add6-f23c91369f2d@28e6f67c-tpsyo0-tqgocx-1plv4.nw4.hyhuawei.com:443?insecure=1&sni=28e6f67c-tpsyo0-tqgocx-1plv4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-420cd08f606d1aa98ef736aaa8ae5ed2
+
+# Tested at: 2026-12-04 11:48:43 | Response: 0.497s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@29416f2f-tpsyo0-tujecz-1qkeg.nw4.hyhuawei.com:443?insecure=1&sni=29416f2f-tpsyo0-tujecz-1qkeg.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-5d92f811d29895d8b5d0e81ac58e3a20
+
+# Tested at: 2026-12-04 11:48:45 | Response: 0.147s | IP: 3.16.50.88 | Country: 🇺🇸 United States - US
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?sni=vpn-us-004.fastervpn.world#%F0%9F%87%BA%F0%9F%87%B8US-7754416b856976c3e6b2cd8b3fc1dc05
 
-# Tested at: 2026-12-03 19:38:02 | Response: 0.246s | IP: 38.76.150.108 | Country: 🇺🇸 United States - US
-hysteria2://AIcYjw5Oc9Rrrr9SGDUBbBIC@38.76.150.108:36712?insecure=1&sni=38.76.150.108#%F0%9F%87%BA%F0%9F%87%B8US-dc4b93735e5df37c24910961fdf2885c
+# Tested at: 2026-12-04 11:48:45 | Response: 0.829s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@3417a8da-tmm5c0-ttyjoe-ieln.sg7.hyhuawei.com:443?insecure=1&sni=3417a8da-tmm5c0-ttyjoe-ieln.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-189f2014a526be49bf47bb78af4b2d4c
 
-# Tested at: 2026-12-03 19:38:03 | Response: 0.829s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@335ff608-tpneo0-tujecz-1qkeg.sg7.hyhuawei.com:443?sni=335ff608-tpneo0-tujecz-1qkeg.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-910b7c8a6e13ff31ed8e97a9e0a2186a
+# Tested at: 2026-12-04 11:48:46 | Response: 0.198s | IP: 38.76.150.108 | Country: 🇺🇸 United States - US
+hysteria2://AIcYjw5Oc9Rrrr9SGDUBbBIC@38.76.150.108:36712?sni=off#%F0%9F%87%BA%F0%9F%87%B8US-dc4b93735e5df37c24910961fdf2885c
 
-# Tested at: 2026-12-03 19:38:03 | Response: 0.822s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9@390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com:443?insecure=1&sni=390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-5653c4cbe6dd50a47151b2c136b6768f
+# Tested at: 2026-12-04 11:48:46 | Response: 1.426s | IP: 31.57.248.176 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160?sni=www.bing.com%2523%25e9%25a6%2583%25e5%259a%259f%25e9%25a6%2583%25e5%259a%25a2%257chk%257c%2540wxgqlfx%257c147#%F0%9F%87%AD%F0%9F%87%B0HK-19c76452fb35548d28cf7d3b6f6dc04a
 
-# Tested at: 2026-12-03 19:38:03 | Response: 0.832s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:48:46 | Response: 0.811s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@354dccb8-tpsyo0-tphxte-1h5u7.sg7.hyhuawei.com:443?insecure=1&sni=354dccb8-tpsyo0-tphxte-1h5u7.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-d206a9601e3a59a2c81551556c95f8bd
+
+# Tested at: 2026-12-04 11:48:46 | Response: 0.821s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@35a58058-tpsyo0-tpv2b9-1o8ak.sg7.hyhuawei.com:443?insecure=1&sni=35a58058-tpsyo0-tpv2b9-1o8ak.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-f35bbf671e1b6bec63a7344a0bb05cbe
+
+# Tested at: 2026-12-04 11:48:46 | Response: 0.814s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
 hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@384a47d5-tpsyo0-tsvp7t-1kcpe.sg7.hyhuawei.com:443?insecure=1&sni=384a47d5-tpsyo0-tsvp7t-1kcpe.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-a2d236b4df259c2f0cc382bd66d50fd2
 
-# Tested at: 2026-12-03 19:38:03 | Response: 0.824s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@3d62ffa2-tmm5c0-ttx5yr-1j0y6.sg7.hyhuawei.com:443?insecure=1&sni=3d62ffa2-tmm5c0-ttx5yr-1j0y6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-bc4a082e2106a813d5bfd4048672487c
+# Tested at: 2026-12-04 11:48:46 | Response: 0.819s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9@390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com:443?insecure=1&sni=390d213c-tmm5c0-ts3rye-mrtr.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-5653c4cbe6dd50a47151b2c136b6768f
 
-# Tested at: 2026-12-03 19:38:03 | Response: 0.876s | IP: 43.200.6.228 | Country: 🇰🇷 South Korea - KR
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@43.200.6.228:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7KR-3c1dc867aa14c818b27958d48539486c
-
-# Tested at: 2026-12-03 19:38:03 | Response: 0.931s | IP: 38.60.221.131 | Country: 🇷🇺 Russia - RU
-hysteria2://HnNQVP5gozAoG5Gx@38.60.221.131:36001?sni=ru2.nebulacloud.win#%F0%9F%87%B7%F0%9F%87%BARU-d202047312d75cd4ef985b1ec161086f
-
-# Tested at: 2026-12-03 19:38:03 | Response: 0.915s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com:443?sni=3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ea77f29a1d643e892753afd6bdeb0ce7
-
-# Tested at: 2026-12-03 19:38:03 | Response: 1.076s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@2a977a41-tpneo0-tvb36r-1qwom.sg7.hyhuawei.com:443?sni=2a977a41-tpneo0-tvb36r-1qwom.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-55c23fe1d43f3541816a166e4c05ed5b
-
-# Tested at: 2026-12-03 19:38:03 | Response: 0.979s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com:443?sni=38c1e720-tpneo0-tujecz-1qkeg.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-7edd608b590504dc00a03b1c2cc1ccd9
-
-# Tested at: 2026-12-03 19:38:03 | Response: 1.030s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:48:46 | Response: 0.820s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
 hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@3fae27ed-tpneo0-u4ai7k-z7a1.sg7.hyhuawei.com:443?insecure=1&sni=3fae27ed-tpneo0-u4ai7k-z7a1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-01643fb8c04863230b1227a6a9dcd37b
 
-# Tested at: 2026-12-03 19:38:03 | Response: 1.035s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://a4c9b7cc-a816-11ed-9f65-f23c9164ca5d@3b7fa214-tmm5c0-tny186-4lg6.sg7.hyhuawei.com:443?insecure=1&sni=3b7fa214-tmm5c0-tny186-4lg6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-0db59665f59f434394899e695aa11d73
+# Tested at: 2026-12-04 11:48:46 | Response: 1.056s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@3d62ffa2-tmm5c0-ttx5yr-1j0y6.sg7.hyhuawei.com:443?insecure=1&sni=3d62ffa2-tmm5c0-ttx5yr-1j0y6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-bc4a082e2106a813d5bfd4048672487c
 
-# Tested at: 2026-12-03 19:38:03 | Response: 1.191s | IP: 38.54.45.100 | Country: 🇦🇷 Argentina - AR
-hysteria2://Qy5Qgp8jmFnlQgF1@38.54.45.100:36001?sni=ar2.nebulacloud.win#%F0%9F%87%A6%F0%9F%87%B7AR-297fa8cb439605f85d30c5f74ae56e5d
+# Tested at: 2026-12-04 11:48:46 | Response: 1.077s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com:443?sni=3ccb74ed-tmm5c0-ttyjoe-ieln.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ea77f29a1d643e892753afd6bdeb0ce7
 
-# Tested at: 2026-12-03 19:38:03 | Response: 1.208s | IP: 38.54.63.125 | Country: 🇿🇦 South Africa - ZA
-hysteria2://5GQnGtM16bSFVS1w@38.54.63.125:56001?sni=rsa-1.nebulacloud.win#%F0%9F%87%BF%F0%9F%87%A6ZA-72ced515ce0c5ed0e6d09deb1d523cad
+# Tested at: 2026-12-04 11:48:46 | Response: 1.077s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://f13f964e-f06c-11ec-a858-f23c91cfbbc9@3bb85bf1-tpsyo0-tt2yf5-1j61y.nw4.hyhuawei.com:443?insecure=1&sni=3bb85bf1-tpsyo0-tt2yf5-1j61y.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-added765260a58f36b3092aba228e360
 
-# Tested at: 2026-12-03 19:38:04 | Response: 1.896s | IP: 3.1.64.221 | Country: 🇸🇬 Singapore - SG
-hysteria2://Bb4uMaiFpXo0QTRK@3.1.64.221:56001?sni=sg-ls-a1.nebulacloud.win#%F0%9F%87%B8%F0%9F%87%ACSG-34a0ae292d4d49c385ba9fb6c255c74b
+# Tested at: 2026-12-04 11:48:47 | Response: 1.261s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://e4499a62-0cfe-11eb-ad8c-f23c9164ca5d@3f2a3a74-tpneo0-tpftcp-13x18.nw4.hyhuawei.com:443?insecure=1&sni=3f2a3a74-tpneo0-tpftcp-13x18.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9700149653eedfb468cec6eea901c9da
 
-# Tested at: 2026-12-03 19:38:04 | Response: 0.793s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://51362ab6-b5e6-11ea-ad28-f23c913c8d2b@37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com:443?sni=37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9ec4ed82a3d1a20306a6cd84649b85e3
+# Tested at: 2026-12-04 11:48:49 | Response: 0.512s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com:443?sni=38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-db8cc4e87dff31f86d7635edbc2cfb8d
 
-# Tested at: 2026-12-03 19:38:04 | Response: 2.090s | IP: 31.57.248.176 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160?sni=31.57.248.176#%F0%9F%87%AD%F0%9F%87%B0HK-19c76452fb35548d28cf7d3b6f6dc04a
-
-# Tested at: 2026-12-03 19:38:04 | Response: 0.844s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com:443?sni=3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-cf710383292424bfb73d106854e469a6
-
-# Tested at: 2026-12-03 19:38:04 | Response: 2.365s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@2dd0472e-tmm5c0-twj07b-fm2v.hk3.hyhuawei.com:443?sni=2dd0472e-tmm5c0-twj07b-fm2v.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-b8351f66c1be816f96cd7da90443a700
-
-# Tested at: 2026-12-03 19:38:05 | Response: 2.979s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com:443?insecure=1&sni=3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9e6b05daff1baf2bd8ecf08f1f51b600
-
-# Tested at: 2026-12-03 19:38:05 | Response: 0.808s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@2fa8cd30-tpneo0-u093mf-1mina.sg7.hyhuawei.com:443?sni=2fa8cd30-tpneo0-u093mf-1mina.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-42441faf41bf7917a9526fb7a8d7fe4e
-
-# Tested at: 2026-12-03 19:38:05 | Response: 2.635s | IP: 42.200.173.148 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://alvin9999.com@42.200.173.148:34567?sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0HK-93e421fc58931821c008ccb17eddc58b
-
-# Tested at: 2026-12-03 19:38:06 | Response: 1.091s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@39c981a4-tmm5c0-u093mf-1mina.hk3.hyhuawei.com:443?insecure=1&sni=39c981a4-tmm5c0-u093mf-1mina.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-80a04dd49e38054c1c6dde8f4ba9243e
-
-# Tested at: 2026-12-03 19:38:06 | Response: 0.640s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://adbd0a82-3336-11ed-bd7c-f23c913c8d2b@37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com:443?sni=37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ec82a8ce80151a417d7c6ddd89cc9f9e
-
-# Tested at: 2026-12-03 19:38:08 | Response: 2.727s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com:443?sni=2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-d6d53f84216ec76559b674aabcd987d1
-
-# Tested at: 2026-12-03 19:38:09 | Response: 1.050s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@43d50c30-tpneo0-ttyyk7-1h0r9.nw4.hyhuawei.com:443?sni=43d50c30-tpneo0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-cb76e81ab2feae5e0e2298abf803dac4
-
-# Tested at: 2026-12-03 19:38:09 | Response: 1.276s | IP: 177.177.223.49 | Country: 🇸🇨 Seychelles - SC
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com#%F0%9F%87%B8%F0%9F%87%A8SC-a78d0fb354706a3b7b4f101edeeb173a
-
-# Tested at: 2026-12-03 19:38:10 | Response: 0.930s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:48:49 | Response: 0.715s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://3437f34e-1b77-11eb-8684-f23c913c8d2b@3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com:443?sni=3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ef40d52c4abe2dadc15c9760b8fd1c01
 
-# Tested at: 2026-12-03 19:38:11 | Response: 2.840s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com:443?sni=42895e4c-tpneo0-trpvht-1ey07.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-5ce24d320e0e0b361ccd032711f33c48
+# Tested at: 2026-12-04 11:48:51 | Response: 0.842s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@43d50c30-tpneo0-ttyyk7-1h0r9.nw4.hyhuawei.com:443?sni=43d50c30-tpneo0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-cb76e81ab2feae5e0e2298abf803dac4
 
-# Tested at: 2026-12-03 19:38:13 | Response: 0.487s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://d6abdbda-fe9d-11ec-bb74-f23c9164ca5d@451a76ad-tpneo0-tw661e-1isea.nw4.hyhuawei.com:443?sni=451a76ad-tpneo0-tw661e-1isea.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-22588fe510a8e9213623e7c109228fed
+# Tested at: 2026-12-04 11:48:51 | Response: 0.400s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@3eec7c52-tpsyo0-u4ai7k-z7a1.nw4.hyhuawei.com:443?insecure=1&sni=3eec7c52-tpsyo0-u4ai7k-z7a1.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-1602287a1d85510762e1af87ebce2918
 
-# Tested at: 2026-12-03 19:38:26 | Response: 0.182s | IP: 47.89.232.46 | Country: 🇺🇸 United States - US
-hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?insecure=1&sni=hysteria2.local#%F0%9F%87%BA%F0%9F%87%B8US-a760b8dae73315babb1d4cc0f045a0da
+# Tested at: 2026-12-04 11:48:52 | Response: 1.025s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://5acc7a7c-d7ea-11eb-8673-f23c9164ca5d@43f78fe4-tpsyo0-u1dz9j-12hj8.sg7.hyhuawei.com:443?insecure=1&sni=43f78fe4-tpsyo0-u1dz9j-12hj8.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-c12b6744d78d233364c68353cf0f86de
 
-# Tested at: 2026-12-03 19:38:27 | Response: 0.570s | IP: 72.56.21.252 | Country: 🇳🇱 The Netherlands - NL
-hysteria2://gf1:gfhysteria2024@5.129.235.85:443?insecure=1&sni=5.129.235.85#%F0%9F%87%B3%F0%9F%87%B1NL-b94c9fb4658ccd37ff249d50e37b2af6
+# Tested at: 2026-12-04 11:48:52 | Response: 0.612s | IP: 46.250.250.149 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm846529de:fDltA44fHPR5OcTUeCTeZT0p@46.250.250.149:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-f891322b37c86419f2f2946200c9d1ea
 
-# Tested at: 2026-12-03 19:38:27 | Response: 0.825s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://bd515574-3b10-11ee-ac14-f23c9164ca5d@46077a21-tmm5c0-tu0ezx-1m7l4.sg7.hyhuawei.com:443?insecure=1&sni=46077a21-tmm5c0-tu0ezx-1m7l4.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cba4f96b05d1ea8a4075396def406120
+# Tested at: 2026-12-04 11:48:52 | Response: 0.970s | IP: 46.250.240.80 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR@46.250.240.80:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-e0ad3d9d8add24a4169fefdaff170e88
 
-# Tested at: 2026-12-03 19:38:27 | Response: 0.842s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@48b38cc4-tpneo0-tpsg94-1jbj0.sg7.hyhuawei.com:443?sni=48b38cc4-tpneo0-tpsg94-1jbj0.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-06073f9643c668a0f3750cd1151b70e2
+# Tested at: 2026-12-04 11:48:52 | Response: 1.159s | IP: 46.250.240.80 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR@46.250.240.80:8445?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-aba9f2e89e0cbe9293b586ed6e07c414
 
-# Tested at: 2026-12-03 19:38:27 | Response: 0.846s | IP: 85.234.69.5 | Country: 🇩🇪 Germany - DE
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@5.129.222.159:443?sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%A9%F0%9F%87%AADE-73b7d1875e22990cbbbc4aa8d7970bca
+# Tested at: 2026-12-04 11:48:52 | Response: 1.183s | IP: 46.250.240.80 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR@46.250.240.80:8446?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-dda8b7d883b3f08ae4b993a49a6f45a0
 
-# Tested at: 2026-12-03 19:38:27 | Response: 1.031s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@488c1b92-tmm5c0-tuklme-ueq.sg7.hyhuawei.com:443?insecure=1&sni=488c1b92-tmm5c0-tuklme-ueq.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-1a57036424046d43479e7fe0698b1a49
+# Tested at: 2026-12-04 11:48:53 | Response: 1.357s | IP: 46.250.240.80 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm107b6b31:x9lCXcevA4axCKSgEcx3iJIR@46.250.240.80:8447?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-221bb52ed65869e1cd3ebf4f35b6ac37
 
-# Tested at: 2026-12-03 19:38:27 | Response: 1.039s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com:443?sni=4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ad54f0336ed454a70a73b1806e63fbe0
+# Tested at: 2026-12-04 11:48:55 | Response: 1.077s | IP: 147.45.227.36 | Country: 🇷🇺 Russia - RU
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com#%F0%9F%87%B7%F0%9F%87%BARU-a78d0fb354706a3b7b4f101edeeb173a
 
-# Tested at: 2026-12-03 19:38:27 | Response: 1.045s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://526a1128-7487-11ee-9bca-f23c913c8d2b@490d5ec5-tpneo0-tpw4i4-1pckg.sg7.hyhuawei.com:443?insecure=1&sni=490d5ec5-tpneo0-tpw4i4-1pckg.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-26734f9f03a3da30f7029f01436886c8
+# Tested at: 2026-12-04 11:49:06 | Response: 0.192s | IP: 47.89.232.46 | Country: 🇺🇸 United States - US
+hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?sni=47.89.232.46#%F0%9F%87%BA%F0%9F%87%B8US-a760b8dae73315babb1d4cc0f045a0da
 
-# Tested at: 2026-12-03 19:38:27 | Response: 1.091s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@4edb5b8d-tmm5c0-tubliy-1la7v.nw4.hyhuawei.com:443?sni=4edb5b8d-tmm5c0-tubliy-1la7v.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-3e4b9995505c9e537f9f41c710a502b1
-
-# Tested at: 2026-12-03 19:38:27 | Response: 1.186s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@4d216440-tmm5c0-u4ai7k-z7a1.hk3.hyhuawei.com:443?insecure=1&sni=4d216440-tmm5c0-u4ai7k-z7a1.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-31bc5660492d50e3d57460a480b70127
-
-# Tested at: 2026-12-03 19:38:27 | Response: 1.188s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com:443?sni=4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-df2af92d545dcf02a10db8036d72df4f
-
-# Tested at: 2026-12-03 19:38:28 | Response: 1.552s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@4a453e27-tm96o0-tnggms-6gn6.sg7.hyhuawei.com:443?sni=4a453e27-tm96o0-tnggms-6gn6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-d7fd694ee4a9f433b7332fbb24a2ad2f
-
-# Tested at: 2026-12-03 19:38:28 | Response: 1.891s | IP: 48.102.130.17 | Country: 🇺🇸 United States - US
-hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#%F0%9F%87%BA%F0%9F%87%B8US-b1231737e82c52b78a67b6e59db9d9ff
-
-# Tested at: 2026-12-03 19:38:29 | Response: 2.496s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com:443?sni=47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-dae3d26770754c1d5aac11cb32975b9d
-
-# Tested at: 2026-12-03 19:38:29 | Response: 2.659s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com:443?sni=479c54e2-tpneo0-u10a65-1os43.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-c89bd833a39103b0bf66498f4b96c333
-
-# Tested at: 2026-12-03 19:38:29 | Response: 0.365s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f13f964e-f06c-11ec-a858-f23c91cfbbc9@46b75bde-tpneo0-tt2yf5-1j61y.nw4.hyhuawei.com:443?sni=46b75bde-tpneo0-tt2yf5-1j61y.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-d193879cae446c23d168ec677fdf5000
-
-# Tested at: 2026-12-03 19:38:29 | Response: 1.033s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:49:07 | Response: 0.820s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
 hysteria2://3bd247a8-993e-11ec-a8bf-f23c91cfbbc9@460229ed-tmm5c0-u4ai7k-z7a1.sg7.hyhuawei.com:443?insecure=1&sni=460229ed-tmm5c0-u4ai7k-z7a1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-f3b6e7d61c3d7a194a4cf8d08b439791
 
-# Tested at: 2026-12-03 19:38:29 | Response: 0.402s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@4b5512c3-tmm5c0-trnd2c-jjv2.sg7.hyhuawei.com:443?insecure=1&sni=4b5512c3-tmm5c0-trnd2c-jjv2.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-4894d0cf369c3c5ff565ff84c72ce759
+# Tested at: 2026-12-04 11:49:07 | Response: 1.131s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@46768875-tpsyo0-ttyyk7-1h0r9.nw4.hyhuawei.com:443?insecure=1&sni=46768875-tpsyo0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-2ef24064d6b6146376ae1d29417c9aac
 
-# Tested at: 2026-12-03 19:38:30 | Response: 0.405s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-04 11:49:08 | Response: 1.599s | IP: 48.102.201.212 | Country: 🇫🇮 Finland - FI
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AEFI-be4aae0c614031aaf8b0963bba384b71
+
+# Tested at: 2026-12-04 11:49:08 | Response: 2.055s | IP: 48.102.130.17 | Country: 🇺🇸 United States - US
+hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#%F0%9F%87%BA%F0%9F%87%B8US-b1231737e82c52b78a67b6e59db9d9ff
+
+# Tested at: 2026-12-04 11:49:09 | Response: 0.835s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@4a453e27-tm96o0-tnggms-6gn6.sg7.hyhuawei.com:443?sni=4a453e27-tm96o0-tnggms-6gn6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-d7fd694ee4a9f433b7332fbb24a2ad2f
+
+# Tested at: 2026-12-04 11:49:09 | Response: 0.841s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://f13f964e-f06c-11ec-a858-f23c91cfbbc9@46b75bde-tpneo0-tt2yf5-1j61y.nw4.hyhuawei.com:443?sni=46b75bde-tpneo0-tt2yf5-1j61y.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-d193879cae446c23d168ec677fdf5000
+
+# Tested at: 2026-12-04 11:49:10 | Response: 0.407s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@4d949f5a-tpneo0-ttyyk7-1h0r9.sg7.hyhuawei.com:443?insecure=1&sni=4d949f5a-tpneo0-ttyyk7-1h0r9.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-fb0a880167bc307f7f85bfd13e5ec04e
+
+# Tested at: 2026-12-04 11:49:10 | Response: 0.400s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@47e8da4a-tpsyo0-trpvht-1ey07.sg7.hyhuawei.com:443?insecure=1&sni=47e8da4a-tpsyo0-trpvht-1ey07.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-48da071281f8fed11a85e46fc3f67455
+
+# Tested at: 2026-12-04 11:49:10 | Response: 1.020s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
 hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@496b9e5d-tmeqo0-0-1imi4.sg7.hyhuawei.com:443?insecure=1&sni=496b9e5d-tmeqo0-0-1imi4.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-9f2dfc31eb84b576f087b5f26a495f4d
 
-# Tested at: 2026-12-03 19:38:30 | Response: 0.407s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@49da66ef-tmm5c0-u5ip77-duku.sg7.hyhuawei.com:443?insecure=1&sni=49da66ef-tmm5c0-u5ip77-duku.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-fb226bc7ed581aef88ee23c109a47900
-
-# Tested at: 2026-12-03 19:38:30 | Response: 0.954s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:49:10 | Response: 0.629s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@48aab474-tpneo0-trpvht-1ey07.nw4.hyhuawei.com:443?sni=48aab474-tpneo0-trpvht-1ey07.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-6efeeb61b3a67f109efa1258ba48d5ac
 
-# Tested at: 2026-12-03 19:38:33 | Response: 0.469s | IP: 51.15.16.68 | Country: 🇳🇱 The Netherlands - NL
+# Tested at: 2026-12-04 11:49:11 | Response: 0.437s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@4edb5b8d-tmm5c0-tubliy-1la7v.nw4.hyhuawei.com:443?sni=4edb5b8d-tmm5c0-tubliy-1la7v.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-3e4b9995505c9e537f9f41c710a502b1
+
+# Tested at: 2026-12-04 11:49:13 | Response: 0.455s | IP: 51.15.16.68 | Country: 🇳🇱 The Netherlands - NL
 hysteria2://capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8447?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%B3%F0%9F%87%B1NL-96efa2978c8981d412ebf55e5d8282bd
 
-# Tested at: 2026-12-03 19:38:33 | Response: 0.477s | IP: 50.7.95.228 | Country: 🇺🇸 United States - US
+# Tested at: 2026-12-04 11:49:13 | Response: 0.619s | IP: 54.37.136.194 | Country: 🇫🇷 France - FR
+hysteria2://capadm9020594b:KO8VzRUMXtScdlkOszSE57Dj@54.37.136.194:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AB%F0%9F%87%B7FR-cb3c1b70919c4785ca362e6aaa63c3a7
+
+# Tested at: 2026-12-04 11:49:13 | Response: 0.752s | IP: 50.7.95.228 | Country: 🇺🇸 United States - US
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%BA%F0%9F%87%B8US-104ae6db3af930279db314983b69033e
 
-# Tested at: 2026-12-03 19:38:33 | Response: 0.500s | IP: 51.15.16.68 | Country: 🇳🇱 The Netherlands - NL
-hysteria2://capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%B3%F0%9F%87%B1NL-3ba63bb6241e213536c640c4ce5a6c47
+# Tested at: 2026-12-04 11:49:13 | Response: 0.812s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://e4499a62-0cfe-11eb-ad8c-f23c9164ca5d@540694b9-tpneo0-tpftcp-13x18.sg7.hyhuawei.com:443?sni=540694b9-tpneo0-tpftcp-13x18.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-6bfdeca77dcb3c96fec4a3d20988d35d
 
-# Tested at: 2026-12-03 19:38:33 | Response: 0.506s | IP: 51.15.19.206 | Country: 🇳🇱 The Netherlands - NL
-hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?insecure=1&obfs=salamander&sni=sni-here.com#%F0%9F%87%B3%F0%9F%87%B1NL-921f2b2e01f119f3eec8258ef2a534ff
+# Tested at: 2026-12-04 11:49:13 | Response: 1.104s | IP: 72.56.21.252 | Country: 🇳🇱 The Netherlands - NL
+hysteria2://gf1:gfhysteria2024@5.129.235.85:443?insecure=1&sni=5.129.235.85#%F0%9F%87%B3%F0%9F%87%B1NL-b94c9fb4658ccd37ff249d50e37b2af6
 
-# Tested at: 2026-12-03 19:38:33 | Response: 0.525s | IP: 51.15.16.68 | Country: 🇳🇱 The Netherlands - NL
-hysteria2://capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8445?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%B3%F0%9F%87%B1NL-5b71bfc3e5deb45759159d27f1b0737a
+# Tested at: 2026-12-04 11:49:13 | Response: 1.145s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@5e342337-tpsyo0-u2e9xs-2b2n.nw4.hyhuawei.com:443?insecure=1&sni=5e342337-tpsyo0-u2e9xs-2b2n.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9a9d0e346499f543bbef16fd11334ead
 
-# Tested at: 2026-12-03 19:38:33 | Response: 0.966s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com:443?insecure=1&sni=50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-fcfc94a233b96e533c05ac6fa2a80fee
-
-# Tested at: 2026-12-03 19:38:34 | Response: 0.981s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com:443?insecure=1&sni=5192c2e2-tpsyo0-tr7ru7-141tv.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-4540effb32ec619f8df0af62f101e390
-
-# Tested at: 2026-12-03 19:38:35 | Response: 1.360s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com:443?sni=52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-6d3588aadfc4b6d51aa98971fc35c83f
-
-# Tested at: 2026-12-03 19:38:36 | Response: 1.704s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com:443?insecure=1&sni=50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-d74477732f13c719edf44514f6c7b986
-
-# Tested at: 2026-12-03 19:38:38 | Response: 0.222s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@64.32.13.230:443?sni=0a2298d1-tm3mo0-0-1rfon.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:38 | Response: 0.187s | IP: 2610:150:c001:4:8ae:2e19:258f:53c2 | Country: 🇺🇸 United States - US
-hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@64.32.13.230:443?sni=f98f32f1-tmm5c0-tv7dx2-py5w.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:38 | Response: 0.191s | IP: 2610:150:c001:4:853:efe5:4f40:b546 | Country: 🇺🇸 United States - US
-hysteria2://51362ab6-b5e6-11ea-ad28-f23c913c8d2b@64.32.13.230:443?sni=4e5b2b98-tmm5c0-tnkuks-wujn.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:38 | Response: 0.193s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@64.32.13.230:443?sni=807fc395-tmm5c0-u5ip77-duku.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.220s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@64.32.13.230:443?sni=ac8140ad-tmm5c0-tvk1qn-19les.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.222s | IP: 2610:150:c001:4:80d:4203:1c99:6bf9 | Country: 🇺🇸 United States - US
-hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@64.32.13.230:443?sni=9507c324-tnhmo0-tohhws-zn8y.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.242s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@64.32.13.230:443?sni=73395328-tmm5c0-tpv2b9-1o8ak.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.286s | IP: 2610:150:c001:4:892:6cb0:20f7:2ef9 | Country: 🇺🇸 United States - US
-hysteria2://a18ef18e-293a-11ef-b76e-f23c91cfbbc9@64.32.13.230:443?sni=2bc9e946-tmm5c0-u1dafb-1ro8s.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.292s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@64.32.13.230:443?sni=fed5d047-tmeqo0-0-1imi4.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.390s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@64.32.13.230:443?sni=5333a31b-tmm5c0-tujecz-1qkeg.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.385s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@64.32.13.230:443?sni=35b28de6-tmkao0-tnnrly-g43g.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.397s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@64.32.13.230:443?sni=3afac95e-tmm5c0-u3xqxa-1q91p.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.587s | IP: 54.94.22.243 | Country: 🇧🇷 Brazil - BR
-hysteria2://lXaaSgUbfZ0HPa8K@54.94.22.243:36001?sni=br-ls-a-2.czzhkractqqakfzdmrgd.cc#%F0%9F%87%A7%F0%9F%87%B7BR-5b0b89234dfb9e02695e9930fe8f0070
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.521s | IP: 2001:bc8:32d7:17b::100 | Country: 🇫🇷 France - FR
-hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR-88024b9fe2da4405eb67fb8fd2b4ff82
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.817s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com:443?sni=54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-bb50874a97a254beb016d50e050752c0
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.832s | IP: 54.179.78.173 | Country: 🇸🇬 Singapore - SG
-hysteria2://uuM6G8donNQ4SIei@54.179.78.173:16001?sni=sg-ls-y-7.czzhkractqqakfzdmrgd.cc#%F0%9F%87%B8%F0%9F%87%ACSG-4de289c7f0a9dd5bffcc0a3fac9be62c
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.846s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@597c48d9-tpneo0-u3xqxa-1q91p.sg7.hyhuawei.com:443?sni=597c48d9-tpneo0-u3xqxa-1q91p.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-c62cfbd9446cdbc9beeb00de37ed1dbb
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.837s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@5ff2db5c-tpneo0-tv7zgh-1ijh5.sg7.hyhuawei.com:443?sni=5ff2db5c-tpneo0-tv7zgh-1ijh5.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-15985025617efc8e60ee2781caa195d3
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.820s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@65660747-tpsyo0-u4zg37-1jcwu.sg7.hyhuawei.com:443?insecure=1&sni=65660747-tpsyo0-u4zg37-1jcwu.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-7f19601878d16c47068b219b2016b916
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.859s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@659ca5b0-tpneo0-tqqtmn-6gn6.nw4.hyhuawei.com:443?sni=659ca5b0-tpneo0-tqqtmn-6gn6.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-1bd241635593aaca42272049e42ffc43
-
-# Tested at: 2026-12-03 19:38:39 | Response: 0.965s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:49:15 | Response: 1.227s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://20f87b02-0eaa-11eb-8684-f23c913c8d2b@5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com:443?sni=5d3edf35-tpneo0-tphvvu-gacy.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-de0e29e56e819085e3760363c21377ac
 
-# Tested at: 2026-12-03 19:38:39 | Response: 0.500s | IP: 62.210.113.151 | Country: 🇫🇷 France - FR
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR-84c92f6084fb754dc6b16a45f45373e3
+# Tested at: 2026-12-04 11:49:16 | Response: 0.587s | IP: 57.131.38.163 | Country: 🇮🇹 Italy - IT
+hysteria2://capadm7792ee98:bcyrI3aUI0DywVcBD169DxfA@57.131.38.163:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AE%F0%9F%87%B9IT-23bbad84235efa2d6aa0454959b9ba51
 
-# Tested at: 2026-12-03 19:38:39 | Response: 1.041s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@64.32.13.230:443?sni=d758db8f-tmeqo0-0-1jcwu.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
+# Tested at: 2026-12-04 11:49:16 | Response: 0.244s | IP: 51.15.16.68 | Country: 🇳🇱 The Netherlands - NL
+hysteria2://capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%B3%F0%9F%87%B1NL-3ba63bb6241e213536c640c4ce5a6c47
 
-# Tested at: 2026-12-03 19:38:39 | Response: 0.601s | IP: 62.210.124.146 | Country: 🇫🇷 France - FR
-hysteria2://github.com/Alvin9999-newpac/fanqiang@62.210.7.139:60111?insecure=1&sni=62.210.7.139#%F0%9F%87%AB%F0%9F%87%B7FR-65613709678ebeefc7f5b7903ad586f6
+# Tested at: 2026-12-04 11:49:16 | Response: 0.249s | IP: 51.15.16.68 | Country: 🇳🇱 The Netherlands - NL
+hysteria2://capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8445?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%B3%F0%9F%87%B1NL-5b71bfc3e5deb45759159d27f1b0737a
 
-# Tested at: 2026-12-03 19:38:39 | Response: 1.189s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com:443?sni=54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-baf838d25f83d2c6af5d769d8bfd93e2
+# Tested at: 2026-12-04 11:49:16 | Response: 0.913s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com:443?sni=54fbc9a9-tpp9c0-tuu6ec-jjv2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-bb50874a97a254beb016d50e050752c0
 
-# Tested at: 2026-12-03 19:38:39 | Response: 1.189s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com:443?sni=5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-a69f1f295a754088848c47ec00df9a98
+# Tested at: 2026-12-04 11:49:16 | Response: 1.033s | IP: 51.15.19.206 | Country: 🇳🇱 The Netherlands - NL
+hysteria2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&sni=hysteria.udpgw.com#%F0%9F%87%B3%F0%9F%87%B1NL-921f2b2e01f119f3eec8258ef2a534ff
 
-# Tested at: 2026-12-03 19:38:40 | Response: 0.849s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com:443?insecure=1&sni=67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-f39766fe8f3826fd972eeb8412852421
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.395s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com:443?insecure=1&sni=5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-2fa06cb96e9faa025d1f5cc0b6fea579
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.457s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com:443?insecure=1&sni=5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-4b5b5c37b44d21335689574c6229304a
-
-# Tested at: 2026-12-03 19:38:40 | Response: 0.642s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@6eb43d1f-tmeqo0-0-1jcwu.sg7.hyhuawei.com:443?insecure=1&sni=6eb43d1f-tmeqo0-0-1jcwu.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-cd5dcc8e41e53cff5a95cb57707e649e
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.546s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com:443?sni=5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-1537bc66059f3161b040f0a391212902
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.044s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@6318d09c-tmm5c0-tv7zgh-1ijh5.sg7.hyhuawei.com:443?insecure=1&sni=6318d09c-tmm5c0-tv7zgh-1ijh5.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-5c13f505546b543cd433a91fe84275e9
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.566s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com:443?sni=5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-8b5f65b17174219ea5d65aa659704e7f
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.707s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com:443?sni=61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-e13c4be72b8c1b8f6923c72298e2dcef
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.325s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com:443?sni=66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-f0c4e6a2fbef441bc295c3f45b03ebe9
-
-# Tested at: 2026-12-03 19:38:40 | Response: 0.821s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@6a3b19cf-tmm5c0-tpv2b9-1o8ak.nw4.hyhuawei.com:443?sni=6a3b19cf-tmm5c0-tpv2b9-1o8ak.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-c7c1f1178fd7688cb0ec7b6870b0b715
-
-# Tested at: 2026-12-03 19:38:40 | Response: 0.828s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@6dc87866-tpneo0-tphxte-1h5u7.sg7.hyhuawei.com:443?insecure=1&sni=6dc87866-tpneo0-tphxte-1h5u7.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-9beeb97f68c64e1cf86f292e447e0e71
-
-# Tested at: 2026-12-03 19:38:40 | Response: 0.839s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://336501b6-51d2-11ee-a993-f23c9164ca5d@69d9117a-tpneo0-uaf248-1c9em.sg7.hyhuawei.com:443?sni=69d9117a-tpneo0-uaf248-1c9em.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-00d5070221f01e9fc080f4118bd132ae
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.876s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com:443?sni=64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-343fbbac47c3c030c0722f878c0617b2
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.937s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
-hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@64.32.13.230:443?sni=7498a61c-tmm5c0-u093mf-1mina.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:40 | Response: 1.471s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@633b0024-tmm5c0-ttx5yr-1j0y6.hk3.hyhuawei.com:443?sni=633b0024-tmm5c0-ttx5yr-1j0y6.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-3d8b7cdbf1ab3d95b7258a28cb312174
-
-# Tested at: 2026-12-03 19:38:41 | Response: 2.600s | IP: 66.94.121.46 | Country: 🇺🇸 United States - US
-hysteria2://gf1:gfhysteria2024@66.94.121.46:443?insecure=1&sni=66.94.121.46#%F0%9F%87%BA%F0%9F%87%B8US-21200f77f72e0fb038fe150d85fc402d
-
-# Tested at: 2026-12-03 19:38:41 | Response: 0.127s | IP: 2610:150:c001:4:8e6:1210:390a:64f9 | Country: 🇺🇸 United States - US
-hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@64.32.13.230:443?sni=6312058b-tmm5c0-tubliy-1la7v.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
-
-# Tested at: 2026-12-03 19:38:42 | Response: 2.295s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@6dd24f6b-tm96o0-tnggms-6gn6.hk3.hyhuawei.com:443?sni=6dd24f6b-tm96o0-tnggms-6gn6.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ae40a106269fc729f78ad7381e7cd1d9
-
-# Tested at: 2026-12-03 19:38:42 | Response: 0.439s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-04 11:49:18 | Response: 0.925s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
 hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@59d3c036-tpneo0-tvh2gy-1qzi1.nw4.hyhuawei.com:443?sni=59d3c036-tpneo0-tvh2gy-1qzi1.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-cec587799b525046eb79693205a00853
 
-# Tested at: 2026-12-03 19:38:42 | Response: 0.428s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com:443?sni=610dd534-tpneo0-u2e9xs-2b2n.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-f88d289eb48178ab41a9dcdeade6cbfe
+# Tested at: 2026-12-04 11:49:18 | Response: 0.408s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@597c48d9-tpneo0-u3xqxa-1q91p.sg7.hyhuawei.com:443?sni=597c48d9-tpneo0-u3xqxa-1q91p.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-c62cfbd9446cdbc9beeb00de37ed1dbb
 
-# Tested at: 2026-12-03 19:38:43 | Response: 0.609s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@6b198304-tpneo0-ttxkqc-e06r.nw4.hyhuawei.com:443?sni=6b198304-tpneo0-ttxkqc-e06r.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-aadb4a987dbb42fc037a0edbd4571bcb
+# Tested at: 2026-12-04 11:49:19 | Response: 0.953s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@57c116cd-tpsyo0-twuk0i-1hzyr.nw4.hyhuawei.com:443?insecure=1&sni=57c116cd-tpsyo0-twuk0i-1hzyr.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-11cadbd8b25654330845cc66cb29eec4
 
-# Tested at: 2026-12-03 19:38:44 | Response: 0.386s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com:443?sni=6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-841384b00691ecddb3c5a2aba2533fcb
+# Tested at: 2026-12-04 11:49:19 | Response: 0.239s | IP: 2610:150:c001:4:892:7b15:805b:49a | Country: 🇺🇸 United States - US
+hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@64.32.13.230:443?sni=0a2298d1-tm3mo0-0-1rfon.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
 
-# Tested at: 2026-12-03 19:38:51 | Response: 0.850s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@84a3a2f6-tmm5c0-tvh2gy-1qzi1.sg7.hyhuawei.com:443?insecure=1&sni=84a3a2f6-tmm5c0-tvh2gy-1qzi1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-1e32c61d73f298107e51f28d2bda66a5
+# Tested at: 2026-12-04 11:49:19 | Response: 0.185s | IP: 2607:5300:203:17c6::1 | Country: 🇨🇦 Canada - CA
+hysteria2://capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20@66.70.179.198:8446?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%A8%F0%9F%87%A6CA-89b5748d1d46acf83ae44f97ec6a30a4
 
-# Tested at: 2026-12-03 19:38:51 | Response: 1.012s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://51362ab6-b5e6-11ea-ad28-f23c913c8d2b@7108fdc9-tmm5c0-tnkuks-wujn.nw4.hyhuawei.com:443?sni=7108fdc9-tmm5c0-tnkuks-wujn.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-9ded8778a51a9a24bf1ad8fd596e434e
+# Tested at: 2026-12-04 11:49:19 | Response: 0.479s | IP: 51.89.194.151 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm402393c2:nAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8446?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-09b0d02949ba294c9c71a436f7fd17bc
 
-# Tested at: 2026-12-03 19:38:52 | Response: 1.839s | IP: 8.211.175.236 | Country: 🇯🇵 Japan - JP
-hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5JP-c62230684083548b3f3018294064aa59
+# Tested at: 2026-12-04 11:49:19 | Response: 0.499s | IP: 51.89.194.151 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm402393c2:nAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-1da1022ad59b6024fb99621dae9de8e7
 
-# Tested at: 2026-12-03 19:38:58 | Response: 1.002s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bb85e074-b0c2-11ea-ad28-f23c913c8d2b@85715c75-tmm5c0-tncdxq-m0b9.nw4.hyhuawei.com:443?sni=85715c75-tmm5c0-tncdxq-m0b9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-bb13904b36ffa24720ec427513c80aba
+# Tested at: 2026-12-04 11:49:19 | Response: 0.477s | IP: 51.89.194.151 | Country: 🇬🇧 United Kingdom - GB
+hysteria2://capadm402393c2:nAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8447?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AC%F0%9F%87%A7GB-b363359e437de320b6ccbc846901b1c0
 
-# Tested at: 2026-12-03 19:38:58 | Response: 1.042s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@90d8cc5f-tpneo0-tv7dx2-py5w.sg7.hyhuawei.com:443?sni=90d8cc5f-tpneo0-tv7dx2-py5w.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-ae196113f57781300286ac1be411195a
+# Tested at: 2026-12-04 11:49:19 | Response: 0.540s | IP: 51.77.217.70 | Country: 🇫🇷 France - FR
+hysteria2://capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%AB%F0%9F%87%B7FR-a26fc4d338103aa755656d647e44ff7a
 
-# Tested at: 2026-12-03 19:38:58 | Response: 1.161s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com:443?insecure=1&sni=88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-5e46336847914de4da76e56ce6abb31c
+# Tested at: 2026-12-04 11:49:19 | Response: 0.493s | IP: 62.210.124.146 | Country: 🇫🇷 France - FR
+hysteria2://dongtaiwang.com@62.210.124.146:22000?sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7FR-88024b9fe2da4405eb67fb8fd2b4ff82
 
-# Tested at: 2026-12-03 19:38:59 | Response: 2.860s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@8c05abce-tnhmo0-tohhws-zn8y.hk3.hyhuawei.com:443?insecure=1&sni=8c05abce-tnhmo0-tohhws-zn8y.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-745d9eec0c847cce0c74eb1cb8adf4e0
+# Tested at: 2026-12-04 11:49:20 | Response: 1.300s | IP: 64.32.13.203 | Country: 🇺🇸 United States - US
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@64.32.13.230:443?sni=5333a31b-tmm5c0-tujecz-1qkeg.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8US-9f7662d97e6612a3667412adbccb46f9
 
-# Tested at: 2026-12-03 19:39:04 | Response: 0.399s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@d970d356-tpneo0-tsdg75-tlhh.sg7.hyhuawei.com:443?sni=d970d356-tpneo0-tsdg75-tlhh.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-6bb65764f66a2013c520c47a1b1f6ed3
+# Tested at: 2026-12-04 11:49:20 | Response: 0.869s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@6a3b19cf-tmm5c0-tpv2b9-1o8ak.nw4.hyhuawei.com:443?insecure=1&sni=6a3b19cf-tmm5c0-tpv2b9-1o8ak.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-c7c1f1178fd7688cb0ec7b6870b0b715
 
-# Tested at: 2026-12-03 19:39:07 | Response: 0.872s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com:443?insecure=1&sni=a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-246624781cc0c1ad86203e95d58588ad
+# Tested at: 2026-12-04 11:49:30 | Response: 0.123s | IP: 74.208.55.79 | Country: 🇺🇸 United States - US
+hysteria2://capadm3ef1363f:bR6c1ouATNxwJW5ZxGr8JF72@74.208.55.79:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%BA%F0%9F%87%B8US-d71b09d5dd4493ae2695700f9310308a
 
-# Tested at: 2026-12-03 19:39:07 | Response: 0.448s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@cdee86d8-tpneo0-tsr0am-z93q.nw4.hyhuawei.com:443?sni=cdee86d8-tpneo0-tsr0am-z93q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-eb66a1aff75d33371e23099775eae6e8
+# Tested at: 2026-12-04 11:49:30 | Response: 0.202s | IP: 74.208.55.79 | Country: 🇺🇸 United States - US
+hysteria2://capadm3ef1363f:bR6c1ouATNxwJW5ZxGr8JF72@74.208.55.79:8445?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%BA%F0%9F%87%B8US-c2cbc885b7c8d207bc3ffe16a4f997fd
 
-# Tested at: 2026-12-03 19:39:10 | Response: 0.846s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9@d51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com:443?insecure=1&sni=d51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-4b5868de2650474c76d042278e2bf2df
+# Tested at: 2026-12-04 11:49:36 | Response: 0.653s | IP: 171.22.183.158 | Country: 🇳🇱 The Netherlands - NL
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%F0%9F%87%B3%F0%9F%87%B1NL-11c50968485ac7b1f522049698b9ec06
 
-# Tested at: 2026-12-03 19:39:10 | Response: 1.019s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@b8b66348-tpsyo0-u4zg37-1jcwu.nw4.hyhuawei.com:443?insecure=1&sni=b8b66348-tpsyo0-u4zg37-1jcwu.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-f5e5eeade79b36b05c998a17ea962101
+# Tested at: 2026-12-04 11:49:36 | Response: 0.790s | IP: 89.163.239.238 | Country: 🇩🇪 Germany - DE
+hysteria2://capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444?insecure=1&obfs=salamander&sni=vpn.local#%F0%9F%87%A9%F0%9F%87%AADE-6fb9c7b38e0bd00cf159c85b7fe9db0e
 
-# Tested at: 2026-12-03 19:39:11 | Response: 0.809s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com:443?sni=baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-be4ff9c3aac7377eeeabfb5217e0ca7e
+# Tested at: 2026-12-04 11:49:43 | Response: 0.816s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@c9da88e9-tmm5c0-u10a65-1os43.sg7.hyhuawei.com:443?insecure=1&sni=c9da88e9-tmm5c0-u10a65-1os43.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-eccc456e07617dbf1b2e8f89665b18ed
 
-# Tested at: 2026-12-03 19:39:11 | Response: 0.809s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com:443?sni=b349b298-tmm5c0-tpda83-1lkbs.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-6a64b495ae50834b2e0b85912d6161d8
+# Tested at: 2026-12-04 11:49:44 | Response: 1.039s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com:443?insecure=1&sni=c4f4c444-tmkao0-tnnrly-g43g.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-6698b2de24732e406645205fcdb22ac9
 
-# Tested at: 2026-12-03 19:39:11 | Response: 0.824s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://c12f73f6-e8c7-11ed-9246-f23c9164ca5d@b3848d3d-tpneo0-tqqtmn-6gn6.sg7.hyhuawei.com:443?sni=b3848d3d-tpneo0-tqqtmn-6gn6.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-0219ec744ce687cefec0a831a71f9e39
+# Tested at: 2026-12-04 11:49:44 | Response: 1.106s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@c58136f7-tmm5c0-trnd2c-jjv2.nw4.hyhuawei.com:443?sni=c58136f7-tmm5c0-trnd2c-jjv2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-65cc616b3584652937d1e85b55f9b76d
 
-# Tested at: 2026-12-03 19:39:11 | Response: 0.970s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com:443?sni=bfe4e87e-tmm5c0-twj07b-fm2v.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-76188fed37e14a79abc8eb1bc0cd7051
+# Tested at: 2026-12-04 11:49:50 | Response: 1.023s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://3437f34e-1b77-11eb-8684-f23c913c8d2b@dafd2988-tpsyo0-unh4sc-xm0q.nw4.hyhuawei.com:443?insecure=1&sni=dafd2988-tpsyo0-unh4sc-xm0q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-da5f7ef072da21222fb9b1bb323f3aac
 
-# Tested at: 2026-12-03 19:39:13 | Response: 0.974s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com:443?sni=e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-54bdf39fb3656f29d545db0bfb99d450
+# Tested at: 2026-12-04 11:49:50 | Response: 1.084s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com:443?sni=ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-de667ed54349901c0493c898aafbf346
 
-# Tested at: 2026-12-03 19:39:13 | Response: 0.824s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://3437f34e-1b77-11eb-8684-f23c913c8d2b@cab7217a-tpneo0-unh4sc-xm0q.sg7.hyhuawei.com:443?insecure=1&sni=cab7217a-tpneo0-unh4sc-xm0q.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-13e0fcc8ed05e66271742d5be8ec68db
+# Tested at: 2026-12-04 11:50:00 | Response: 0.864s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
+hysteria2://e4499a62-0cfe-11eb-ad8c-f23c9164ca5d@e316fd47-tmm5c0-tpftcp-13x18.sg7.hyhuawei.com:443?sni=e316fd47-tmm5c0-tpftcp-13x18.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-766486c6b0d416f021a27666f275c172
 
-# Tested at: 2026-12-03 19:39:13 | Response: 0.831s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://f13f964e-f06c-11ec-a858-f23c91cfbbc9@ca645aca-tmm5c0-tt2yf5-1j61y.sg7.hyhuawei.com:443?insecure=1&sni=ca645aca-tmm5c0-tt2yf5-1j61y.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-93b03384af634204d90cb71466224556
+# Tested at: 2026-12-04 11:50:01 | Response: 1.327s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
+hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@eaad78ef-tmm5c0-to0mym-z93q.sg7.hyhuawei.com:443?insecure=1&sni=eaad78ef-tmm5c0-to0mym-z93q.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-bcb7be1dab6e73e2705af5647ecf42cc
 
-# Tested at: 2026-12-03 19:39:14 | Response: 1.452s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com:443?insecure=1&sni=b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-b14d750a79b59bc45e4404d7e943c011
+# Tested at: 2026-12-04 11:50:03 | Response: 0.387s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
+hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@f7afb605-tmm5c0-tvh2gy-1qzi1.nw4.hyhuawei.com:443?insecure=1&sni=f7afb605-tmm5c0-tvh2gy-1qzi1.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-aa066a77615275cc5c4555a2d8851e68
 
-# Tested at: 2026-12-03 19:39:15 | Response: 0.410s | IP: 172.236.139.236 | Country: 🇸🇬 Singapore - SG
-hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@c944c8c0-tpneo0-ttxkqc-e06r.sg7.hyhuawei.com:443?sni=c944c8c0-tpneo0-ttxkqc-e06r.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-0c86c28dd362a4b22e47032432d7310d
+# Tested at: 2026-12-04 11:50:09 | Response: 0.574s | IP: 2602:fa4f:a30:a70c:ebd3:e5f9:b201:1e6c | Country: 🇯🇵 Japan - JP
+hysteria2://36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6@jpk.wentibuxiaobuda.xyz:443?sni=jpk.wentibuxiaobuda.xyz#%F0%9F%87%AF%F0%9F%87%B5JP-604c8e5e1e70bc26881412d0992b2ca6
 
-# Tested at: 2026-12-03 19:39:15 | Response: 2.495s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://f93486ce-cc84-11ed-9e98-f23c913c8d2b@b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com:443?insecure=1&sni=b9bccf5a-tmeqo0-0-1jcwu.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-375fd3a9d2476c6b1b2b06f9db72cc84
-
-# Tested at: 2026-12-03 19:39:22 | Response: 0.782s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@e9cff406-tpneo0-tvb36r-1qwom.nw4.hyhuawei.com:443?sni=e9cff406-tpneo0-tvb36r-1qwom.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-5ecf6c4ba5fa5a3f6e21d03510aa4ebb
-
-# Tested at: 2026-12-03 19:39:22 | Response: 0.806s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@f6438f1c-tpneo0-u7lsyt-1khwf.nw4.hyhuawei.com:443?sni=f6438f1c-tpneo0-u7lsyt-1khwf.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ec339015db4a595524b7a318d4aff155
-
-# Tested at: 2026-12-03 19:39:22 | Response: 0.838s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://f609abb4-ed17-11ee-9fa2-f23c9164ca5d@f73343cb-tmm5c0-txfm0f-1qxa1.sg7.hyhuawei.com:443?sni=f73343cb-tmm5c0-txfm0f-1qxa1.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-307369bd3c84b464dab6b5a444f4bda9
-
-# Tested at: 2026-12-03 19:39:22 | Response: 0.846s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@ee485983-tpneo0-twjnjx-1q9g2.sg7.hyhuawei.com:443?sni=ee485983-tpneo0-twjnjx-1q9g2.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-0a3128684c9776254131e879580374a5
-
-# Tested at: 2026-12-03 19:39:22 | Response: 0.893s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@f12fc398-tpneo0-tqc4dn-2rrb.nw4.hyhuawei.com:443?sni=f12fc398-tpneo0-tqc4dn-2rrb.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-ad977a98d1999647e8165768be8300ff
-
-# Tested at: 2026-12-03 19:39:22 | Response: 1.013s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com:443?sni=fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-c00610f89a91612f1a4cdfd8d6a87e39
-
-# Tested at: 2026-12-03 19:39:22 | Response: 1.036s | IP: 2600:3c15::2000:3dff:fe0a:ca19 | Country: 🇸🇬 Singapore - SG
-hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@f3e81f7d-tpp9c0-tvvhcz-tl32.sg7.hyhuawei.com:443?insecure=1&sni=f3e81f7d-tpp9c0-tvvhcz-tl32.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%ACSG-3c94829a107506fb09848befff615f92
-
-# Tested at: 2026-12-03 19:39:22 | Response: 1.452s | IP: 203.198.86.142 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@fa86aac8-tmeqo0-0-1imi4.nw4.hyhuawei.com:443?insecure=1&sni=fa86aac8-tmeqo0-0-1imi4.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-7576c016171f6367c52c9e720a227bdf
-
-# Tested at: 2026-12-03 19:39:23 | Response: 1.810s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-908051a464fa8c8ecf6c7a01d8927e93
-
-# Tested at: 2026-12-03 19:39:23 | Response: 2.212s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://28213b50-7ed5-11ee-add6-f23c91369f2d@f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com:443?insecure=1&sni=f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-f03468577923eda17c4cc854fa3b7731
-
-# Tested at: 2026-12-03 19:39:23 | Response: 2.295s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@e2d73212-tpneo0-u5ip77-duku.hk3.hyhuawei.com:443?sni=e2d73212-tpneo0-u5ip77-duku.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-da812bcb8f3bb3dbd8e3c60ed7204df4
-
-# Tested at: 2026-12-03 19:39:23 | Response: 2.600s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com:443?sni=ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-3e147bae3b0bc9586f879dc3121f5f23
-
-# Tested at: 2026-12-03 19:39:25 | Response: 1.368s | IP: 119.236.249.180 | Country: 🇭🇰 Hong Kong - HK
-hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@f6ee1f7e-tpneo0-tvk1qn-19les.hk3.hyhuawei.com:443?sni=f6ee1f7e-tpneo0-tvk1qn-19les.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0HK-34fca4f10efa3ee9440378b8cd376d38
-
-# Tested at: 2026-12-03 19:39:28 | Response: 0.595s | IP: 46.20.105.110 | Country: 🇬🇧 United Kingdom - GB
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7GB-ade8bd39a869d660f6d931d68e3e6323
+# Tested at: 2026-12-04 11:50:31 | Response: 0.582s | IP: 2a05:541:104:f8::1 | Country: 🇫🇷 France - FR
+hysteria2://ab92c3c2-8ffa-4818-a54b-d901b00e348b@voronezh.autorazbor.org:443?sni=voronezh.autorazbor.org#%F0%9F%87%AB%F0%9F%87%B7FR-0baa40fb96316afbe87a6529be8c97d9
 
