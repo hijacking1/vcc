@@ -1,61 +1,67 @@
 # Working TROJAN Configurations (URL Format)
-# Generated at: 2026-12-11 10:06:33
+# Generated at: 2026-12-12 05:40:00
 # Format: Each line contains one working configuration as URL
 
-# Tested at: 2026-12-11 11:43:28 | Response: 2.206s | IP: 104.28.152.174 | Country: 🇺🇸 United States - US
-trojan://auto@104.17.128.1:2096?fp=chrome&host=azadnet-5o5.pages.dev&path=%2Fazadnet-5o5.pages.dev%2F%3Fed%3D2560&security=tls&sni=azadnet-5o5.pages.dev&type=ws#%F0%9F%87%BA%F0%9F%87%B8US-5c3928eeb4188abf8873d45785a5b177
+# Tested at: 2026-12-12 07:15:22 | Response: 0.898s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
+trojan://bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w@151.115.101.137:443?security=tls#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
 
-# Tested at: 2026-12-11 11:46:19 | Response: 0.959s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh@151.115.101.137:443?alpn=h2%2Chttp%2F1.1&fp=firefox&security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
-
-# Tested at: 2026-12-11 11:46:20 | Response: 1.180s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://PogNeek8Yh2tkoL-SPqroS86LVUMRXj3@151.115.101.142:443?alpn=h2%2Chttp%2F1.1&fp=firefox&security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-c2de3f65c89c3afc5dbdf4a055cdd2ca
-
-# Tested at: 2026-12-11 11:46:21 | Response: 0.959s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w@151.115.101.137:443?security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
-
-# Tested at: 2026-12-11 11:46:21 | Response: 1.087s | IP: 151.115.101.141 | Country: 🇵🇱 Poland - PL
-trojan://BYJqNZa-zcV4DwuboogRHBc2RknDEKHV@151.115.101.137:443?security=tls&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1PL-e318413f2106b329de2d28ba1d7dcd0c
-
-# Tested at: 2026-12-11 11:46:22 | Response: 0.538s | IP: 154.23.160.126 | Country: 🇺🇸 United States - US
+# Tested at: 2026-12-12 07:15:23 | Response: 0.278s | IP: 154.23.160.126 | Country: 🇺🇸 United States - US
 trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?security=tls&sni=154.23.160.126#%F0%9F%87%BA%F0%9F%87%B8US-36dc143a9b12009d3cf78e7a449dc524
 
-# Tested at: 2026-12-11 11:46:33 | Response: 0.680s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
+# Tested at: 2026-12-12 07:15:35 | Response: 0.982s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=raw#%F0%9F%87%A9%F0%9F%87%AADE-20d24a870e2da6edb6235cc92f745ef3
+
+# Tested at: 2026-12-12 07:15:35 | Response: 0.990s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AADE-20d24a870e2da6edb6235cc92f745ef3
 
-# Tested at: 2026-12-11 11:48:05 | Response: 2.448s | IP: 173.234.15.84 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-12 07:16:11 | Response: 1.344s | IP: 103.196.155.144 | Country: 🇮🇩 Indonesia - ID
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?host=id2.nathaya.web.id&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws#%F0%9F%87%AE%F0%9F%87%A9ID-e3e91fa1219b114ed28932d73690446b
+
+# Tested at: 2026-12-12 07:16:11 | Response: 1.570s | IP: 103.196.155.144 | Country: 🇮🇩 Indonesia - ID
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.46.6:443?host=id2.nathaya.web.id&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws#%F0%9F%87%AE%F0%9F%87%A9ID-83e71bc416b52b22c16994eee6dbb211
+
+# Tested at: 2026-12-12 07:16:52 | Response: 1.134s | IP: 2402:a7c0:3003:104:1c00:30ff:fe00:12b | Country: 🇸🇬 Singapore - SG
 trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&sni=173.234.15.84#%F0%9F%87%B8%F0%9F%87%ACSG-7a9e196693c55c96cf729543590f1ed2
 
-# Tested at: 2026-12-11 11:48:31 | Response: 0.906s | IP: 185.14.47.138 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-12 07:17:21 | Response: 1.403s | IP: 185.14.47.138 | Country: 🇭🇰 Hong Kong - HK
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%AD%F0%9F%87%B0HK-0e6968597e5c0a9e88112b56bfab3ae0
 
-# Tested at: 2026-12-11 11:50:46 | Response: 0.906s | IP: 45.135.228.80 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-12 07:17:52 | Response: 0.623s | IP: 193.123.160.109 | Country: 🇯🇵 Japan - JP
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&sni=193.123.160.109#%F0%9F%87%AF%F0%9F%87%B5JP-375ea36bf07969acf9d3f22012a62c64
+
+# Tested at: 2026-12-12 07:19:06 | Response: 0.304s | IP: 31.57.47.120 | Country: 🇺🇸 United States - US
+trojan://7618568b-ef60-4157-a192-1bc18a8932a7@31.57.47.120:24413?security=tls&sni=v1us9.stablenode.cloud&type=raw#%F0%9F%87%BA%F0%9F%87%B8US-b91985f4732e54c3c1e5a8d0c84d78a9
+
+# Tested at: 2026-12-12 07:19:06 | Response: 0.653s | IP: 31.57.47.120 | Country: 🇺🇸 United States - US
+trojan://1faf4714-e935-4277-911e-89cae6786f63@31.57.47.120:24421?security=tls&sni=v1us9.stablenode.cloud#%F0%9F%87%BA%F0%9F%87%B8US-cd42d3133e867d297fb0f4386302bd8c
+
+# Tested at: 2026-12-12 07:19:46 | Response: 0.900s | IP: 45.135.228.80 | Country: 🇸🇬 Singapore - SG
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click#%F0%9F%87%B8%F0%9F%87%ACSG-c865bc2fed597537c6260329bf6fc9a9
 
-# Tested at: 2026-12-11 11:50:46 | Response: 1.047s | IP: 45.135.228.80 | Country: 🇸🇬 Singapore - SG
+# Tested at: 2026-12-12 07:19:46 | Response: 1.112s | IP: 45.135.228.80 | Country: 🇸🇬 Singapore - SG
 trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&type=raw#%F0%9F%87%B8%F0%9F%87%ACSG-c865bc2fed597537c6260329bf6fc9a9
 
-# Tested at: 2026-12-11 11:50:46 | Response: 1.336s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
+# Tested at: 2026-12-12 07:19:46 | Response: 1.553s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AADE-d162b995ab4618fbb8a0cbd47e017fb0
 
-# Tested at: 2026-12-11 11:52:21 | Response: 0.731s | IP: 86.38.247.109 | Country: 🇸🇬 Singapore - SG
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com#%F0%9F%87%B8%F0%9F%87%ACSG-dc18f4a9749e8a0664beaff6d45b07e7
+# Tested at: 2026-12-12 07:20:12 | Response: 1.669s | IP: 47.250.84.25 | Country: 🇲🇾 Malaysia - MY
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?security=tls#%F0%9F%87%B2%F0%9F%87%BEMY-1bd404891ee8217c023a5e960b29ec99
 
-# Tested at: 2026-12-11 11:52:21 | Response: 0.931s | IP: 86.38.247.109 | Country: 🇸🇬 Singapore - SG
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&type=raw#%F0%9F%87%B8%F0%9F%87%ACSG-dc18f4a9749e8a0664beaff6d45b07e7
+# Tested at: 2026-12-12 07:21:21 | Response: 0.900s | IP: 81.28.13.180 | Country: 🇸🇬 Singapore - SG
+trojan://UX82473651@81.28.13.180:443?security=tls&sni=precise-bream.otter826.click#%F0%9F%87%B8%F0%9F%87%ACSG-1dbb18003734813569236e95ec5d9b31
 
-# Tested at: 2026-12-11 11:53:22 | Response: 1.045s | IP: 175.211.171.200 | Country: 🇰🇷 South Korea - KR
+# Tested at: 2026-12-12 07:21:21 | Response: 0.909s | IP: 86.38.247.109 | Country: 🇸🇬 Singapore - SG
+trojan://sshs8_6481354771@86.38.247.109:2087?fp=chrome&host=%3Ftelegram---planb_net---planb_net---planb_net---planb_net&security=tls&sni=ul-singapore1.09vpn.com#%F0%9F%87%B8%F0%9F%87%ACSG-dc18f4a9749e8a0664beaff6d45b07e7
+
+# Tested at: 2026-12-12 07:22:24 | Response: 1.783s | IP: 211.227.73.90 | Country: 🇰🇷 South Korea - KR
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@ddrr2.tube-cat.com:25476?security=tls&sni=r.KR3.cat.bilibili.com#%F0%9F%87%B0%F0%9F%87%B7KR-1b3590b44d6f907de3540f82c16cd1c0
 
-# Tested at: 2026-12-11 11:53:44 | Response: 1.240s | IP: 172.236.131.104 | Country: 🇸🇬 Singapore - SG
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?fp=chrome&security=tls&sni=free.free-host.store#%F0%9F%87%B8%F0%9F%87%ACSG-d1c82b8994012a5e23930114abdc43ad
+# Tested at: 2026-12-12 07:23:20 | Response: 1.223s | IP: 173.234.15.84 | Country: 🇸🇬 Singapore - SG
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?security=tls&sni=m.microsoft.com#%F0%9F%87%B8%F0%9F%87%ACSG-4a612972a9cee59f609237f1bd9a3274
 
-# Tested at: 2026-12-11 11:54:26 | Response: 1.369s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@leviko-sg7036.shopingggg.ir:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AADE-df2dba6b3eed8b037335a5ed297abba3
-
-# Tested at: 2026-12-11 11:54:37 | Response: 1.505s | IP: 185.14.47.138 | Country: 🇭🇰 Hong Kong - HK
+# Tested at: 2026-12-12 07:23:33 | Response: 2.501s | IP: 185.14.47.138 | Country: 🇭🇰 Hong Kong - HK
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%AD%F0%9F%87%B0HK-65442e4325313a2e16138f4893d7d4bb
 
-# Tested at: 2026-12-11 11:54:46 | Response: 0.842s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
+# Tested at: 2026-12-12 07:23:41 | Response: 1.072s | IP: 217.217.222.229 | Country: 🇩🇪 Germany - DE
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AADE-2598de6f54cdffc2681cb5714e3be002
 
