@@ -1,48 +1,48 @@
 {
-  "failed": 348635,
+  "failed": 349039,
   "per_protocol": {
     "hysteria": {
-      "total": 83,
-      "success": 23,
+      "total": 82,
+      "success": 22,
       "failed": 60
     },
     "hysteria2": {
-      "total": 4614,
-      "success": 125,
-      "failed": 4489
+      "total": 4624,
+      "success": 134,
+      "failed": 4490
     },
     "shadowsocks": {
-      "total": 33774,
-      "success": 1206,
-      "failed": 32568
+      "total": 33646,
+      "success": 1273,
+      "failed": 32373
     },
     "shadowsocksr": {
-      "total": 10867,
+      "total": 10975,
       "success": 0,
-      "failed": 10867
+      "failed": 10975
     },
     "trojan": {
-      "total": 48161,
-      "success": 48,
-      "failed": 48113
+      "total": 48107,
+      "success": 27,
+      "failed": 48080
     },
     "tuic": {
-      "total": 268,
+      "total": 253,
       "success": 0,
-      "failed": 268
+      "failed": 253
     },
     "vless": {
-      "total": 206561,
-      "success": 1744,
-      "failed": 204817
+      "total": 206528,
+      "success": 1158,
+      "failed": 205370
     },
     "vmess": {
-      "total": 48948,
-      "success": 1495,
-      "failed": 47453
+      "total": 48968,
+      "success": 1530,
+      "failed": 47438
     }
   },
-  "success": 4641,
-  "total": 353276,
-  "updated_at": "2026-12-19T06:33:04Z"
+  "success": 4144,
+  "total": 353183,
+  "updated_at": "2026-12-19T15:48:42Z"
 }
